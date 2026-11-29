@@ -7014,8 +7014,9 @@
     "scheduled_at": "2026-11-29 16:00",
     "text": "Slide margins: дизайнерын практик зөвлөгөө\n\nDeck-ийн бүх слайдад ижил edge margin, title position, footer zone тогтоо.\n\nProjector, video call, export PDF дээр ирмэгт наалдсан контент тасрахгүй, амьсгалах зайтай үлдэнэ.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-11-29T18:06:51.924189+08:00"
+    "status": "skipped",
+    "synced_at": "2026-11-29T18:06:51.924189+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 774,
