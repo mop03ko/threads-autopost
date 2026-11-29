@@ -6981,16 +6981,21 @@
     "scheduled_at": "2026-11-29 08:30",
     "text": "Би mobile дээр хамгийн чухал нэг үйлдлийг эхэлж хамгаалдаг.\n\nОрон зай багасахад мэдээллийн жинхэнэ эрэмбэ ил гардаг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-205-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-11-29T10:26:29.128057+08:00"
+    "status": "skipped",
+    "synced_at": "2026-11-29T10:26:29.128057+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 607,
     "scheduled_at": "2026-11-29 10:00",
     "text": "Rag гэж юу вэ?\n\nLeft-aligned текстийн баруун захын жигд бус хэлбэр.\n\nRag-д том нүх, шаталсан дүрс үүсвэл line break, баганын өргөн, үгийн сонголтыг нарийн зас.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-11-29T10:26:29.128057+08:00"
+    "status": "processing",
+    "synced_at": "2026-11-29T10:26:29.128057+08:00",
+    "processing_token": "9c33f644-57ef-41b5-9109-3f97eab40fcb",
+    "processing_at": "2026-11-29 10:26",
+    "attempted_at": "2026-11-29 10:26",
+    "publication_phase": "claimed"
   },
   {
     "id": 372,
