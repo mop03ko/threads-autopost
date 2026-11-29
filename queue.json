@@ -6995,7 +6995,8 @@
     "processing_token": "9c33f644-57ef-41b5-9109-3f97eab40fcb",
     "processing_at": "2026-11-29 10:26",
     "attempted_at": "2026-11-29 10:26",
-    "publication_phase": "claimed"
+    "publication_phase": "container_created",
+    "container_id": "17994858651110223"
   },
   {
     "id": 372,
