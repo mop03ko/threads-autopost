@@ -7023,24 +7023,27 @@
     "scheduled_at": "2026-11-29 19:00",
     "text": "Постерын задлан: Photography poster\n\nХүчтэй фото ганцаараа мессежийн тал хувийг шийдэж чадна. Copy-г дурын хоосон газар тавихад зохиомж эвдэрнэ.\n\nЗургийн focal point, negative space, eye direction-ийг ашиглан type-ийн байрлалыг эхээс нь төлөвлө.",
     "image_url": "https://images.pexels.com/photos/3964594/pexels-photo-3964594.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-11-30T03:03:06.937684+08:00"
+    "status": "skipped",
+    "synced_at": "2026-11-30T03:03:06.937684+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 206,
     "scheduled_at": "2026-11-29 20:30",
     "text": "Responsive дизайн бол breakpoint бүрд шинэ зураг зурах ажил биш.\n\nБи хамгийн жижиг, дунд, хамгийн том өргөн дээр системийн зан төлөвийг шалгадаг.\n\nБодит төхөөрөмж breakpoint-ийн яг тоон дээр зогсдоггүй.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-206-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-11-30T03:03:06.937684+08:00"
+    "status": "skipped",
+    "synced_at": "2026-11-30T03:03:06.937684+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 910,
     "scheduled_at": "2026-11-29 22:00",
     "text": "Киноны график дизайн: Tron — Wordmark geometry\n\nӨргөн, өнцөгт үсэг болон тасалдсан шугамын зузаан нь дүрсний circuit хэлтэй нийцдэг.\n\nТуршаад үзээрэй: Custom lettering хийхдээ дүрсний гол geometry-оос 2–3 дүрэм авч бүх үсэгт давт.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/tron-1982-b63be2068d940b828c45.jpg",
-    "status": "pending",
-    "synced_at": "2026-11-30T03:03:06.937684+08:00"
+    "status": "skipped",
+    "synced_at": "2026-11-30T03:03:06.937684+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 207,
