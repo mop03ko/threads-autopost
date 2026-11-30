@@ -7050,13 +7050,15 @@
     "scheduled_at": "2026-11-30 08:30",
     "text": "Би screen хийхээс өмнө гол үйлдлийн flow-г цаасан дээр гаргадаг.\n\nДэлгэц хоорондын шилжилт, шийдвэр, алдаа, буцах зам нийлж туршлага болдог.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-207-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-11-30T09:17:22.411905+08:00",
     "processing_token": "03c01e6d-f51c-4d3d-af45-74d07afdb941",
     "processing_at": "2026-11-30 09:17",
     "attempted_at": "2026-11-30 09:17",
-    "publication_phase": "publishing",
-    "container_id": "17994984717110223"
+    "publication_phase": "published",
+    "container_id": "17994984717110223",
+    "threads_id": "18387588898234263",
+    "posted_at": "2026-11-30 09:17"
   },
   {
     "id": 609,
