@@ -7065,24 +7065,30 @@
     "scheduled_at": "2026-11-30 10:00",
     "text": "Widow гэж юу вэ?\n\nДогол мөрийн сүүлчийн богино мөр дараагийн багана эсвэл хуудасны эхэнд ганцаараа үлдэх алдаа.\n\nWidow-г tracking, line break, copy edit-ээр зас; paragraph хэв маягийн keep options ашиглавал автоматаар хянаж болно.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-11-30T16:54:39.246704+08:00"
+    "status": "skipped",
+    "synced_at": "2026-11-30T16:54:39.246704+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 373,
     "scheduled_at": "2026-11-30 13:00",
     "text": "Magic Resize эсвэл Resize ашигласны дараа copy-г хяналт хий.\n\nFormat бүрт гарчиг break, subject crop, CTA safe area, лого хэмжээ өөрчлөгдөөгүй эсэхийг шалга.\n\nАвтомат resize эхлэл өгдөг; мэргэжлийн үр дүнг хүний final decision бүрдүүлдэг.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-11-30T16:54:39.246704+08:00"
+    "status": "skipped",
+    "synced_at": "2026-11-30T16:54:39.246704+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 610,
     "scheduled_at": "2026-11-30 16:00",
     "text": "Speaker notes: дизайнерын практик зөвлөгөө\n\nСлайд дээр тавих шаардлагагүй тайлбар, эх сурвалж, ярих дарааллыг notes хэсэгт хадгал.\n\nPresentation файл өөр хүнд шилжихэд зөвхөн гоё зураг бус, мессежийн логик бүрэн дамжина.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-11-30T16:54:39.246704+08:00"
+    "status": "processing",
+    "synced_at": "2026-11-30T16:54:39.246704+08:00",
+    "processing_token": "028282fa-c365-4148-8541-cd4577097b91",
+    "processing_at": "2026-11-30 16:54",
+    "attempted_at": "2026-11-30 16:54",
+    "publication_phase": "claimed"
   },
   {
     "id": 775,
