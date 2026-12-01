@@ -7140,13 +7140,15 @@
     "scheduled_at": "2026-12-01 10:00",
     "text": "Orphan гэж юу вэ?\n\nДогол мөрийн эхний мөр хуудасны доод хэсэгт ганцаараа үлдэх typography алдаа.\n\nOrphan-оос сэргийлж heading, paragraph-ийг хамт байлгах keep rule тохируул; гар засвар бүрийг нягтал.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-01T10:59:06.995857+08:00",
     "processing_token": "c71b3910-90e8-4e46-a2f8-57837e9608d5",
     "processing_at": "2026-12-01 10:59",
     "attempted_at": "2026-12-01 10:59",
-    "publication_phase": "publishing",
-    "container_id": "17995108704110223"
+    "publication_phase": "published",
+    "container_id": "17995108704110223",
+    "threads_id": "18139798270636145",
+    "posted_at": "2026-12-01 10:59"
   },
   {
     "id": 374,
