@@ -7188,16 +7188,18 @@
     "scheduled_at": "2026-12-01 20:30",
     "text": "Сайн дизайн тайлбаргүйгээр ажиллах ёстой ч шийдвэр нь тайлбартай байх ёстой.\n\nБи final-аас өмнө хэрэглээний нөхцөл, constraint, reasoning-ээ товч танилцуулдаг.\n\nЯагаад гэдэг нь алга болоход хүн бүр өөрийн дуртай хувилбарыг л сонгоно.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-210-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-02T07:39:13.115608+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-02T07:39:13.115608+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 912,
     "scheduled_at": "2026-12-01 22:00",
     "text": "Киноны график дизайн: Batman (1989) — Хар–шар palette\n\nХоёр өнгийн өндөр ялгарал нь poster, costume mark, merchandise даяар identity-г нэг мөр болгодог.\n\nТуршаад үзээрэй: Campaign-д secondary өнгө нэмэхээс өмнө core хоёр өнгөөр бүх asset ажиллаж байгаа эсэхийг шалга.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/batman-1989-1989-05a65ad69b6153a69872.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-02T07:39:13.115608+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-02T07:39:13.115608+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 211,
