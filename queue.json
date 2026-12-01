@@ -7155,24 +7155,30 @@
     "scheduled_at": "2026-12-01 13:00",
     "text": "Translate ашигласны дараа утга, tone-оо заавал зас.\n\nBrand нэр, бүтээгдэхүүний нэр, мэргэжлийн термин, CTA-г хүний хяналтад оруул. бичвэр expansion-аас зохион байгуулалт эвдэрсэн эсэхийг шалга.\n\nАвтомат орчуулга хурд өгнө, харин редакторын хяналт итгэлцлийг хадгална.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-01T20:09:50.641075+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-01T20:09:50.641075+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 612,
     "scheduled_at": "2026-12-01 16:00",
     "text": "Carousel sequence: дизайнерын практик зөвлөгөө\n\nЭхний slide hook, дунд хэсэг value, сүүлчийн slide action гэсэн урсгал зохио.\n\nSlide бүр тусдаа ойлгогдохын зэрэгцээ next cue, numbering, visual rhythm-аар дараагийн swipe-г өдөө.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-01T20:09:50.641075+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-01T20:09:50.641075+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 776,
     "scheduled_at": "2026-12-01 19:00",
     "text": "Өмнө ба дараа: Border цөөлсөн өөрчлөлт\n\nБүх блок хүрээтэй үед page хүснэгт мэт хүнд харагдана. Сайн хувилбар proximity, арын дэвсгэр, spacing-аар бүлэглэнэ.\n\nBoundary үнэхээр шаардлагатай card-д л border үлдээж line weight, color-ыг намжаа.",
     "image_url": "https://images.pexels.com/photos/11284046/pexels-photo-11284046.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-01T20:09:50.641075+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-01T20:09:50.641075+08:00",
+    "processing_token": "b63cbd23-0a4f-4295-b5c8-8dceecbe7a34",
+    "processing_at": "2026-12-01 20:09",
+    "attempted_at": "2026-12-01 20:09",
+    "publication_phase": "claimed"
   },
   {
     "id": 210,
