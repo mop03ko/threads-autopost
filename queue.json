@@ -7131,16 +7131,21 @@
     "scheduled_at": "2026-12-01 08:30",
     "text": "Би санал авахдаа “юу таалагдав?”-аас гадна “хаана эргэлзэв?” гэж асуудаг.\n\nСайн санал зорилго, хэрэглэгчийн ойлголт, ажиглагдсан асуудлыг тодорхой хэлдэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-209-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-01T10:59:06.995857+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-01T10:59:06.995857+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 611,
     "scheduled_at": "2026-12-01 10:00",
     "text": "Orphan гэж юу вэ?\n\nДогол мөрийн эхний мөр хуудасны доод хэсэгт ганцаараа үлдэх typography алдаа.\n\nOrphan-оос сэргийлж heading, paragraph-ийг хамт байлгах keep rule тохируул; гар засвар бүрийг нягтал.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-01T10:59:06.995857+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-01T10:59:06.995857+08:00",
+    "processing_token": "c71b3910-90e8-4e46-a2f8-57837e9608d5",
+    "processing_at": "2026-12-01 10:59",
+    "attempted_at": "2026-12-01 10:59",
+    "publication_phase": "claimed"
   },
   {
     "id": 374,
