@@ -7335,13 +7335,15 @@
     "scheduled_at": "2026-12-03 22:00",
     "text": "Киноны график дизайн: Jurassic Park — Skeleton iconography\n\nНарийн детальтай бодит дүрсийг нэг өнгийн уншигдах silhouette болгон хялбарчилсан нь дүрсэн тэмдэг design-ийн сайн жишээ.\n\nТуршаад үзээрэй: Complex object-оос танихад зайлшгүй 3–5 шинжийг үлдээн бусдыг хас.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/jurassic-park-1993-1f04423ccb210892acd5.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-03T23:15:27.833423+08:00",
     "processing_token": "b26ae8e8-6bef-4aa7-a686-80581311873a",
     "processing_at": "2026-12-03 23:15",
     "attempted_at": "2026-12-03 23:15",
-    "publication_phase": "publishing",
-    "container_id": "17995425852110223"
+    "publication_phase": "published",
+    "container_id": "17995425852110223",
+    "threads_id": "18221892112357555",
+    "posted_at": "2026-12-03 23:15"
   },
   {
     "id": 215,
