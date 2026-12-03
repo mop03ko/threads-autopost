@@ -7275,48 +7275,57 @@
     "scheduled_at": "2026-12-03 08:30",
     "text": "Би project_asset_version_status гэсэн тогтсон бүтэц ашигладаг.\n\nОгноо, төсөл, хувилбар, төлөв тодорхой байвал хайлт, хүлээлцэх ажил хурдан болдог.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-213-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-03T21:17:36.196783+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-03T21:17:36.196783+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 615,
     "scheduled_at": "2026-12-03 10:00",
     "text": "Typographic hierarchy гэж юу вэ?\n\nХэмжээ, weight, өнгө, зайгаар мэдээллийн ач холбогдлыг ялгах систем.\n\nHeading, subheading, body, caption бүрт тодорхой role өг; нэг түвшинд олон янзын хэв маяг бүү үүсгэ.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-03T21:17:36.196783+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-03T21:17:36.196783+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 376,
     "scheduled_at": "2026-12-03 13:00",
     "text": "Постерын QR кодыг зөвхөн нүдээр шалгаж болохгүй.\n\nХэвлэх бодит хэмжээгээр нь гаргаад утсаар уншуулж, зөв холбоос нээгдэж байгааг шалга.\n\nКодын эргэн тойронд хангалттай хоосон зай үлдээж, дэвсгэрээсээ ялгарч байгааг нягтал.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-03T21:17:36.196783+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-03T21:17:36.196783+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 616,
     "scheduled_at": "2026-12-03 16:00",
     "text": "Squint test: дизайнерын практик зөвлөгөө\n\nДизайн руу нүдээ онийлгон blur мэт харахад том mass, ялгарал, focal point илүү тодордог.\n\nЖижиг деталь алга болсон ч гол мессеж үлдэх ёстой; бүх хэсэг ижил жинтэй бол scale-ийг өөрчил.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-03T21:17:36.196783+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-03T21:17:36.196783+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 778,
     "scheduled_at": "2026-12-03 19:00",
     "text": "Логоны задлан: Optical logo correction\n\nТойрог, гурвалжин, үсэг bounding box-оор төвд байсан ч нүдэнд хазайж харагддаг. Геометр ба perception үргэлж адил биш.\n\nМатематик alignment хийсний дараа логог жижигрүүлж, 1–2 нэгжийн optical correction-ийг зориуд хий.",
     "image_url": "https://images.pexels.com/photos/13450796/pexels-photo-13450796.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-03T21:17:36.196783+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-03T21:17:36.196783+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 214,
     "scheduled_at": "2026-12-03 20:30",
     "text": "Undo history бол version control биш.\n\nБи концепц, хяналт, approved хувилбаруудыг тусад нь хадгалж, буцах цэг үүсгэдэг.\n\nФайл эвдрэхэд зөвхөн цаг биш, шийдвэрийн түүх алга болно.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-214-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-03T21:17:36.196783+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-03T21:17:36.196783+08:00",
+    "processing_token": "c2c737ea-5b68-4afe-88dc-e132ecb6541b",
+    "processing_at": "2026-12-03 21:17",
+    "attempted_at": "2026-12-03 21:17",
+    "publication_phase": "claimed"
   },
   {
     "id": 914,
