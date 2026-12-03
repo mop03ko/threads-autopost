@@ -7325,7 +7325,8 @@
     "processing_token": "c2c737ea-5b68-4afe-88dc-e132ecb6541b",
     "processing_at": "2026-12-03 21:17",
     "attempted_at": "2026-12-03 21:17",
-    "publication_phase": "claimed"
+    "publication_phase": "container_created",
+    "container_id": "17995413549110223"
   },
   {
     "id": 914,
