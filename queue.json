@@ -7320,13 +7320,15 @@
     "scheduled_at": "2026-12-03 20:30",
     "text": "Undo history бол version control биш.\n\nБи концепц, хяналт, approved хувилбаруудыг тусад нь хадгалж, буцах цэг үүсгэдэг.\n\nФайл эвдрэхэд зөвхөн цаг биш, шийдвэрийн түүх алга болно.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-214-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-03T21:17:36.196783+08:00",
     "processing_token": "c2c737ea-5b68-4afe-88dc-e132ecb6541b",
     "processing_at": "2026-12-03 21:17",
     "attempted_at": "2026-12-03 21:17",
-    "publication_phase": "publishing",
-    "container_id": "17995413549110223"
+    "publication_phase": "published",
+    "container_id": "17995413549110223",
+    "threads_id": "17970947937215460",
+    "posted_at": "2026-12-03 21:17"
   },
   {
     "id": 914,
