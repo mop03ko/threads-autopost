@@ -7398,16 +7398,21 @@
     "scheduled_at": "2026-12-04 19:00",
     "text": "Өнгөний задлан: Gradient palette\n\nGradient depth, motion, орчин үеийн мэдрэмж нэмж чадна. Хэт олон stop, буруу hue path нь бохир өнгө үүсгэнэ.\n\nХоёр эсвэл гурван үндсэн stop-оор эхэлж, lightness болон banding-ийг бодит экспорт дээр шалга.",
     "image_url": "https://images.pexels.com/photos/31052377/pexels-photo-31052377.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-04T21:28:35.352473+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-04T21:28:35.352473+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 216,
     "scheduled_at": "2026-12-04 20:30",
     "text": "Та press-ready файл өгөхдөө хамгийн түрүүнд юуг шалгадаг вэ?\n\nБи хэвлэх газраас profile, bleed, safe area, finishing-ийн шаардлагыг эхэлж авдаг.\n\nCMYK gamut, paper, ink, finishing нь дизайны бодит өнгө, ялгаралд нөлөөлнө.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-216-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-04T21:28:35.352473+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-04T21:28:35.352473+08:00",
+    "processing_token": "363d8e3b-c121-450f-8721-57dcdfce1247",
+    "processing_at": "2026-12-04 21:28",
+    "attempted_at": "2026-12-04 21:28",
+    "publication_phase": "claimed"
   },
   {
     "id": 915,
