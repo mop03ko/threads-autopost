@@ -7422,8 +7422,9 @@
     "scheduled_at": "2026-12-04 22:00",
     "text": "Киноны график дизайн: Pulp Fiction — Редакцын cover layout\n\nTitle, portrait, жижиг props нь magazine cover шиг давхарласан ч гол нүүр ба гарчиг хамгийн түрүүнд уншигдана.\n\nТуршаад үзээрэй: Overlap хийхдээ focal face, гарчиг, secondary деталь гэсэн z-order-оо хатуу тогтоо.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/pulp-fiction-1994-70c6dcc60b5753c87edb.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-05T01:14:50.537779+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-05T01:14:50.537779+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 217,
