@@ -7350,16 +7350,21 @@
     "scheduled_at": "2026-12-04 08:30",
     "text": "Би export хийсний дараа файлаа дахин нээж бодит хэмжээгээр нь шалгадаг.\n\nХэмжээ, format, color profile, compression, file name бүгд эцсийн чанарын хэсэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-215-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-04T11:01:21.874868+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-04T11:01:21.874868+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 617,
     "scheduled_at": "2026-12-04 10:00",
     "text": "Grid гэж юу вэ?\n\nЭлементүүдийг тогтвортой байрлуулах мөр, баганын үл үзэгдэх систем.\n\nТорон бүтэц нь бүтээлч байдлыг хорихгүй, шийдвэрийг уялдуулдаг; санаатай эвдэх цэгээ бусад alignment-аар нөх.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-04T11:01:21.874868+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-04T11:01:21.874868+08:00",
+    "processing_token": "733a6d03-5542-4be9-992b-7b097c488093",
+    "processing_at": "2026-12-04 11:01",
+    "attempted_at": "2026-12-04 11:01",
+    "publication_phase": "claimed"
   },
   {
     "id": 377,
