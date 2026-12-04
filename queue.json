@@ -7359,13 +7359,15 @@
     "scheduled_at": "2026-12-04 10:00",
     "text": "Grid гэж юу вэ?\n\nЭлементүүдийг тогтвортой байрлуулах мөр, баганын үл үзэгдэх систем.\n\nТорон бүтэц нь бүтээлч байдлыг хорихгүй, шийдвэрийг уялдуулдаг; санаатай эвдэх цэгээ бусад alignment-аар нөх.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-04T11:01:21.874868+08:00",
     "processing_token": "733a6d03-5542-4be9-992b-7b097c488093",
     "processing_at": "2026-12-04 11:01",
     "attempted_at": "2026-12-04 11:01",
-    "publication_phase": "publishing",
-    "container_id": "17995476174110223"
+    "publication_phase": "published",
+    "container_id": "17995476174110223",
+    "threads_id": "18138512989709427",
+    "posted_at": "2026-12-04 11:01"
   },
   {
     "id": 377,
