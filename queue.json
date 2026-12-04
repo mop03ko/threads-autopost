@@ -7374,16 +7374,21 @@
     "scheduled_at": "2026-12-04 13:00",
     "text": "Canva website хийхдээ desktop preview хангалтгүй.\n\nMobile дээр section order, бичвэр хэмжээ, button tap area, image crop, load мэдрэмжийг тусад нь шалга.\n\nИхэнх хэрэглэгч утсаар ордог тул mobile хяналт нь final design-ийн зайлшгүй хэсэг.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-04T16:20:36.692353+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-04T16:20:36.692353+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 618,
     "scheduled_at": "2026-12-04 16:00",
     "text": "Grayscale test: дизайнерын практик зөвлөгөө\n\nӨнгийг түр салгаж дизайны light-dark мэдээллийн эрэмбэ, ялгарлыг шалга.\n\nCTA, гарчиг, зургийн focal point grayscale дээр нийлж алга болвол зөвхөн hue ялгаанд найдаж байна гэсэн үг.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-04T16:20:36.692353+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-04T16:20:36.692353+08:00",
+    "processing_token": "b674c04f-764b-4043-8191-2df308355cdd",
+    "processing_at": "2026-12-04 16:20",
+    "attempted_at": "2026-12-04 16:20",
+    "publication_phase": "claimed"
   },
   {
     "id": 779,
