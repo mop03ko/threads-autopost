@@ -7383,13 +7383,15 @@
     "scheduled_at": "2026-12-04 16:00",
     "text": "Grayscale test: дизайнерын практик зөвлөгөө\n\nӨнгийг түр салгаж дизайны light-dark мэдээллийн эрэмбэ, ялгарлыг шалга.\n\nCTA, гарчиг, зургийн focal point grayscale дээр нийлж алга болвол зөвхөн hue ялгаанд найдаж байна гэсэн үг.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-04T16:20:36.692353+08:00",
     "processing_token": "b674c04f-764b-4043-8191-2df308355cdd",
     "processing_at": "2026-12-04 16:20",
     "attempted_at": "2026-12-04 16:20",
-    "publication_phase": "publishing",
-    "container_id": "17995499136110223"
+    "publication_phase": "published",
+    "container_id": "17995499136110223",
+    "threads_id": "18379906027209090",
+    "posted_at": "2026-12-04 16:20"
   },
   {
     "id": 779,
