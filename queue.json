@@ -7458,8 +7458,12 @@
     "scheduled_at": "2026-12-05 16:00",
     "text": "Mirror test: дизайнерын практик зөвлөгөө\n\nCanvas-аа хэвтээ эргүүлж шинээр харахад proportion, anatomy, alignment-ийн дассан алдаа тодордог.\n\nФинал зураг, illustration, зохиомж дээр mirror view ашиглаад хэвийн чиглэл рүү буцаан дахин баталгаажуул.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-05T16:18:37.442535+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-05T16:18:37.442535+08:00",
+    "processing_token": "2b23e8f9-234b-4400-b863-a09076ed529f",
+    "processing_at": "2026-12-05 16:18",
+    "attempted_at": "2026-12-05 16:18",
+    "publication_phase": "claimed"
   },
   {
     "id": 780,
