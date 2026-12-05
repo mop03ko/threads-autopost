@@ -7473,24 +7473,27 @@
     "scheduled_at": "2026-12-05 19:00",
     "text": "Үсгийн хэвийн задлан: Numeral style\n\nTabular, proportional, oldstyle numeral өөр хэрэглээнд зориулагдсан. Үнэ, хүснэгт, editorial текстэд нэг хэлбэр тохирохгүй.\n\nTable-д tabular, body бичвэрт proportional эсвэл oldstyle сонгож currency, unit-ийн alignment-ийг шалга.",
     "image_url": "https://images.pexels.com/photos/7722870/pexels-photo-7722870.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-06T00:34:49.114833+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-06T00:34:49.114833+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 218,
     "scheduled_at": "2026-12-05 20:30",
     "text": "Кадрт юу оруулах нь чухал; юуг зориуд үлдээхгүй байх нь бас чухал.\n\nБи зураг авахдаа хүрээний дөрвөн буланг тус бүр шалгадаг.\n\nЖижиг саад, тасарсан хэлбэр, илүүдэл элемент кадрын хүчийг сулруулдаг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-218-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-06T00:34:49.114833+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-06T00:34:49.114833+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 916,
     "scheduled_at": "2026-12-05 22:00",
     "text": "Киноны график дизайн: Se7en — Micro-detail hierarchy\n\nЖижиг annotation, number, underline нь төв үгнээс доогуур ялгаралтай байж судалгааны тэмдэглэл шиг depth өгдөг.\n\nТуршаад үзээрэй: Supporting деталиа жижигрүүлэхээс гадна opacity, weight, spacing-аар гуравдагч түвшинд байрлуул.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/se7en-1995-12b879a76b067d6e92b9.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-06T00:34:49.114833+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-06T00:34:49.114833+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 219,
