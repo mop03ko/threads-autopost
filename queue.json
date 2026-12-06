@@ -7527,13 +7527,15 @@
     "scheduled_at": "2026-12-06 16:00",
     "text": "Device preview: дизайнерын практик зөвлөгөө\n\nСошиал, UI дизайныг ажлын том дэлгэцээр бус бодит утас, tablet дээр preview хий.\n\nФонт хэмжээ, thumb reach, glare, crop, compression-ийг төхөөрөмж дээр шалгасны дараа финал экспорт гарга.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-06T16:01:39.319853+08:00",
     "processing_token": "70750066-58cd-4b3b-acaa-9d0d6f5efc7e",
     "processing_at": "2026-12-06 16:01",
     "attempted_at": "2026-12-06 16:01",
-    "publication_phase": "publishing",
-    "container_id": "17995730106110223"
+    "publication_phase": "published",
+    "container_id": "17995730106110223",
+    "threads_id": "17903248587613340",
+    "posted_at": "2026-12-06 16:01"
   },
   {
     "id": 781,
