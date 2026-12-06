@@ -7542,16 +7542,21 @@
     "scheduled_at": "2026-12-06 19:00",
     "text": "Постерын задлан: Illustration poster\n\nIllustration брэндэд өвөрмөц ертөнц, тайлбарлах боломж өгдөг. хэв маяг нь campaign бүрт өөрчлөгдвөл танигдалт сарнина.\n\nШугамын зузаан, өнгөний багц, character proportion, texture-ийн дүрмийг campaign system болгон баримтжуул.",
     "image_url": "https://images.pexels.com/photos/11462538/pexels-photo-11462538.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-06T20:40:26.375953+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-06T20:40:26.375953+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 220,
     "scheduled_at": "2026-12-06 20:30",
     "text": "Та зураг сонгохдоо гоо сайхныг түрүүлдэг үү, хэрэглээг түрүүлдэг үү?\n\nБи copy хаана байрлахыг бодож байж зураг сонгодог.\n\nНүдний чиглэл, negative space, өнгө, сэтгэл хөдлөл зохион байгуулалттай хамт ажиллана.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-220-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-06T20:40:26.375953+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-06T20:40:26.375953+08:00",
+    "processing_token": "f4ac2709-f79e-4379-90c8-29ccbd206a41",
+    "processing_at": "2026-12-06 20:40",
+    "attempted_at": "2026-12-06 20:40",
+    "publication_phase": "claimed"
   },
   {
     "id": 917,
