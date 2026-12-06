@@ -7551,13 +7551,15 @@
     "scheduled_at": "2026-12-06 20:30",
     "text": "Та зураг сонгохдоо гоо сайхныг түрүүлдэг үү, хэрэглээг түрүүлдэг үү?\n\nБи copy хаана байрлахыг бодож байж зураг сонгодог.\n\nНүдний чиглэл, negative space, өнгө, сэтгэл хөдлөл зохион байгуулалттай хамт ажиллана.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-220-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-06T20:40:26.375953+08:00",
     "processing_token": "f4ac2709-f79e-4379-90c8-29ccbd206a41",
     "processing_at": "2026-12-06 20:40",
     "attempted_at": "2026-12-06 20:40",
-    "publication_phase": "publishing",
-    "container_id": "17995754343110223"
+    "publication_phase": "published",
+    "container_id": "17995754343110223",
+    "threads_id": "18116718701605040",
+    "posted_at": "2026-12-06 20:40"
   },
   {
     "id": 917,
