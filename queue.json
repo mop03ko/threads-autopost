@@ -7599,16 +7599,21 @@
     "scheduled_at": "2026-12-07 13:00",
     "text": "Загвар хайхдаа салбарын нэрээр хязгаарлагдах хэрэггүй.\n\nХүссэн mood, зохион байгуулалт, typography, era, material-аар хай: editorial торон бүтэц, bold type, minimal tech гэх мэт.\n\nИлүү тод хайлт загвар сонголтыг багасгаж, өөрийн art direction-д ойртуулна.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-07T16:49:41.751785+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-07T16:49:41.751785+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 624,
     "scheduled_at": "2026-12-07 16:00",
     "text": "100-percent zoom: дизайнерын практик зөвлөгөө\n\nRaster зураг, sharpness, mask edge, compression-ийг 100 хувь хэмжээнд шалга.\n\nFit-to-screen preview жижиг artifact-ийг нууж болдог; final pixel dimension дээр хэсэг бүрийг spot-check хий.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-07T16:49:41.751785+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-07T16:49:41.751785+08:00",
+    "processing_token": "87c72ad3-eb4a-493a-98bf-af5b2059b709",
+    "processing_at": "2026-12-07 16:49",
+    "attempted_at": "2026-12-07 16:49",
+    "publication_phase": "claimed"
   },
   {
     "id": 782,
