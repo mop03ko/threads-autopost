@@ -7575,16 +7575,21 @@
     "scheduled_at": "2026-12-07 08:30",
     "text": "Би дүрсэн тэмдэг бүрийг 16, 24, 32 пиксел дээр хамтад нь шалгадаг.\n\nШугамын зузаан, corner, optical хэмжээ, perspective тогтвортой байх тусам багц нэг хэлээр ярьдаг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-221-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-07T10:27:58.518014+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-07T10:27:58.518014+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 623,
     "scheduled_at": "2026-12-07 10:00",
     "text": "Baseline grid гэж юу вэ?\n\nBody бичвэрийн мөрүүдийг бүх багана, хуудсанд ижил босоо хэмнэлд барих шугамын систем.\n\nОлон баганатай тайлан, номд leading-тайгаа тааруулж baseline торон бүтэц тохируул; гарчигт уян rule ашигла.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-07T10:27:58.518014+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-07T10:27:58.518014+08:00",
+    "processing_token": "6e3d4649-6ba1-43e3-8b18-39f83fa6184f",
+    "processing_at": "2026-12-07 10:28",
+    "attempted_at": "2026-12-07 10:28",
+    "publication_phase": "claimed"
   },
   {
     "id": 380,
