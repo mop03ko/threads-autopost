@@ -7623,8 +7623,12 @@
     "scheduled_at": "2026-12-07 19:00",
     "text": "UI/UX задлан: Responsive UI\n\nDesktop frame-ийг зүгээр шахахад content priority, navigation, tap target эвдэрнэ. Responsive бол дахин зохион байгуулалт.\n\nContent эвдэрч эхлэх цэгээр breakpoint сонгож, copy length болон image crop-ийг хэмжээ бүрт турш.",
     "image_url": "https://images.pexels.com/photos/28550000/pexels-photo-28550000.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-07T19:17:17.810942+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-07T19:17:17.810942+08:00",
+    "processing_token": "5681832c-9e29-40c1-ac7e-08c86970f60d",
+    "processing_at": "2026-12-07 19:17",
+    "attempted_at": "2026-12-07 19:17",
+    "publication_phase": "claimed"
   },
   {
     "id": 222,
