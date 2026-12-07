@@ -7584,13 +7584,15 @@
     "scheduled_at": "2026-12-07 10:00",
     "text": "Baseline grid гэж юу вэ?\n\nBody бичвэрийн мөрүүдийг бүх багана, хуудсанд ижил босоо хэмнэлд барих шугамын систем.\n\nОлон баганатай тайлан, номд leading-тайгаа тааруулж baseline торон бүтэц тохируул; гарчигт уян rule ашигла.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-07T10:27:58.518014+08:00",
     "processing_token": "6e3d4649-6ba1-43e3-8b18-39f83fa6184f",
     "processing_at": "2026-12-07 10:28",
     "attempted_at": "2026-12-07 10:28",
-    "publication_phase": "publishing",
-    "container_id": "17995826187110223"
+    "publication_phase": "published",
+    "container_id": "17995826187110223",
+    "threads_id": "18150687958603171",
+    "posted_at": "2026-12-07 10:28"
   },
   {
     "id": 380,
