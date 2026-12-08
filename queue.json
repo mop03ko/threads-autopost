@@ -7686,32 +7686,39 @@
     "scheduled_at": "2026-12-08 13:00",
     "text": "Загвар сонгосныхоо дараа хамгийн түрүүнд өнгө солих хэрэггүй.\n\nЭхлээд мэдээллийн эрэмбэ, торон бүтэц, spacing нь таны контентод тохирч байна уу шалга. Дараа нь brand хэв маяг оруул.\n\nСайн бүтэцгүй загварыг зөв өнгө аварч чаддаггүй.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-08T20:55:54.606435+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-08T20:55:54.606435+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 626,
     "scheduled_at": "2026-12-08 16:00",
     "text": "Actual-size print: дизайнерын практик зөвлөгөө\n\nНэрийн хуудас, brochure, label-ийг 100 хувь масштабаар энгийн принтерт туршиж барьж үз.\n\nФонт, margin, fold, QR, гарын мэдрэмж дэлгэц дээрээс өөр тул production-оос өмнө физик алдааг илрүүл.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-08T20:55:54.606435+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-08T20:55:54.606435+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 783,
     "scheduled_at": "2026-12-08 19:00",
     "text": "Өмнө ба дараа: Зургийн чанар зассан өөрчлөлт\n\nБага resolution, хэт sharpen, буруу compression нь сайн зохион байгуулалтыг ч хямд харагдуулдаг. Сайн хувилбар зөв эх, зөв export ашиглана.\n\nFinal display хэмжээнд хангалттай пикселтэй зураг авч, 100 хувь zoom дээр artifact шалга.",
     "image_url": "https://images.pexels.com/photos/8100065/pexels-photo-8100065.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-08T20:55:54.606435+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-08T20:55:54.606435+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 224,
     "scheduled_at": "2026-12-08 20:30",
     "text": "Таны бүтээгдэхүүний хамгийн хэрэгтэй microinteraction аль нь вэ?\n\nБи үйлдэл бүрийн дараа хэрэглэгч юу мэдэх ёстойг жагсаадаг.\n\nButton state, progress, success, error санал нь итгэлцлийг секундийн дотор бүтээдэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-224-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-08T20:55:54.606435+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-08T20:55:54.606435+08:00",
+    "processing_token": "78cc3900-85e1-42fb-8bf8-6c5e96344088",
+    "processing_at": "2026-12-08 20:55",
+    "attempted_at": "2026-12-08 20:55",
+    "publication_phase": "claimed"
   },
   {
     "id": 919,
