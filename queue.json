@@ -7656,13 +7656,15 @@
     "scheduled_at": "2026-12-08 08:30",
     "text": "Би хөдөлгөөн бүрт functional purpose байгаа эсэхийг шалгадаг.\n\nСайн motion өөрчлөлтийг тайлбарлаж, анхаарлыг чиглүүлж, үйлдлийн хариуг мэдрүүлдэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-223-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-08T09:53:56.538589+08:00",
     "processing_token": "348b767b-baa1-4815-8947-5e6768370c33",
     "processing_at": "2026-12-08 09:53",
     "attempted_at": "2026-12-08 09:53",
-    "publication_phase": "publishing",
-    "container_id": "17995969161110223"
+    "publication_phase": "published",
+    "container_id": "17995969161110223",
+    "threads_id": "18442983211183230",
+    "posted_at": "2026-12-08 09:54"
   },
   {
     "id": 625,
