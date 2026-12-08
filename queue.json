@@ -7638,24 +7638,30 @@
     "scheduled_at": "2026-12-07 20:30",
     "text": "Illustration стиль нэг зураг дээр биш, олон нөхцөлд тогтвортой байж систем болдог.\n\nБи шинэ дүрслэл эхлэхээс өмнө хэв маягийн таван тогтмол шинжийг бичдэг.\n\nНэг бүрчлэн сайн ч хамтдаа өөр өөр уран бүтээлчийнх шиг харагдана.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-222-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-08T09:53:56.538589+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-08T09:53:56.538589+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 918,
     "scheduled_at": "2026-12-07 22:00",
     "text": "Киноны график дизайн: Fight Club — Condensed typography\n\nНарийн зайд багтсан өндөр, шахуу үсэг нь зурагт хүчтэй блок үүсгэдэг.\n\nТуршаад үзээрэй: Condensed display-ийг богино гарчигт ашиглаж, tracking ба line-height-ийг гараар тохируул.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/fight-club-1999-e90f37e96cafac683495.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-08T09:53:56.538589+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-08T09:53:56.538589+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 223,
     "scheduled_at": "2026-12-08 08:30",
     "text": "Би хөдөлгөөн бүрт functional purpose байгаа эсэхийг шалгадаг.\n\nСайн motion өөрчлөлтийг тайлбарлаж, анхаарлыг чиглүүлж, үйлдлийн хариуг мэдрүүлдэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-223-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-08T09:53:56.538589+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-08T09:53:56.538589+08:00",
+    "processing_token": "348b767b-baa1-4815-8947-5e6768370c33",
+    "processing_at": "2026-12-08 09:53",
+    "attempted_at": "2026-12-08 09:53",
+    "publication_phase": "claimed"
   },
   {
     "id": 625,
