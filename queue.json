@@ -7728,8 +7728,9 @@
     "scheduled_at": "2026-12-08 22:00",
     "text": "Киноны график дизайн: Amélie — Дугуй хэлбэрийн хэмнэл\n\nНүүр, object, frame доторх curve-үүд давтагдаж, хатуу торон бүтцийг дулаан болгодог.\n\nТуршаад үзээрэй: Mood-оо shape language-аар удирд: rounded form-ыг radius system болон стандартчил.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/am-lie-2001-c29195201931b13756bf.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-09T00:28:32.230469+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-09T00:28:32.230469+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 225,
