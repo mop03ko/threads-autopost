@@ -7661,7 +7661,8 @@
     "processing_token": "348b767b-baa1-4815-8947-5e6768370c33",
     "processing_at": "2026-12-08 09:53",
     "attempted_at": "2026-12-08 09:53",
-    "publication_phase": "claimed"
+    "publication_phase": "container_created",
+    "container_id": "17995969161110223"
   },
   {
     "id": 625,
