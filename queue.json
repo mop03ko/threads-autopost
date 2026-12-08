@@ -7713,13 +7713,15 @@
     "scheduled_at": "2026-12-08 20:30",
     "text": "Таны бүтээгдэхүүний хамгийн хэрэгтэй microinteraction аль нь вэ?\n\nБи үйлдэл бүрийн дараа хэрэглэгч юу мэдэх ёстойг жагсаадаг.\n\nButton state, progress, success, error санал нь итгэлцлийг секундийн дотор бүтээдэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-224-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-08T20:55:54.606435+08:00",
     "processing_token": "78cc3900-85e1-42fb-8bf8-6c5e96344088",
     "processing_at": "2026-12-08 20:55",
     "attempted_at": "2026-12-08 20:55",
-    "publication_phase": "publishing",
-    "container_id": "17996028561110223"
+    "publication_phase": "published",
+    "container_id": "17996028561110223",
+    "threads_id": "17895573768458407",
+    "posted_at": "2026-12-08 20:56"
   },
   {
     "id": 919,
