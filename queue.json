@@ -7773,13 +7773,15 @@
     "scheduled_at": "2026-12-09 19:00",
     "text": "Дизайнерын байр суурь: Accessibility\n\nAccessibility бол нэмэлт feature бус сайн дизайн хийх суурь. ялгарал, keyboard, alt бичвэр, subtitle олон хэрэглэгчийн нөхцөлийг сайжруулна.\n\nBrief болон QA checklist-д accessibility-г эхнээс нь оруулж final дээр нөхөх ажлыг багасга.",
     "image_url": "https://images.pexels.com/photos/245032/pexels-photo-245032.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-09T19:08:10.192821+08:00",
     "processing_token": "b42b6c2e-259b-450f-a4ee-386ad1956b81",
     "processing_at": "2026-12-09 19:08",
     "attempted_at": "2026-12-09 19:08",
-    "publication_phase": "publishing",
-    "container_id": "17996155917110223"
+    "publication_phase": "published",
+    "container_id": "17996155917110223",
+    "threads_id": "18051536321828736",
+    "posted_at": "2026-12-09 19:08"
   },
   {
     "id": 226,
