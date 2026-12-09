@@ -7797,13 +7797,15 @@
     "scheduled_at": "2026-12-09 22:00",
     "text": "Киноны график дизайн: The Lord of the Rings — Faction iconography\n\nНавч, мод, нүд, цагаан гар зэрэг ялгаатай тэмдгүүд бүлэг бүрийг текстгүй танигдуулдаг.\n\nТуршаад үзээрэй: Category дүрсэн тэмдэг бүрийг нэг торон бүтцэд зур, харин silhouette-ийн зан чанарыг зориуд ялга.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/the-lord-of-the-rings-2001-28acd892dcd5f4824649.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-09T22:35:55.222045+08:00",
     "processing_token": "c641878f-4f3a-4449-a4c6-44102f526073",
     "processing_at": "2026-12-09 22:35",
     "attempted_at": "2026-12-09 22:35",
-    "publication_phase": "publishing",
-    "container_id": "17996176068110223"
+    "publication_phase": "published",
+    "container_id": "17996176068110223",
+    "threads_id": "18123638036055170",
+    "posted_at": "2026-12-09 22:36"
   },
   {
     "id": 227,
