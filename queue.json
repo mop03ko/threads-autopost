@@ -7737,40 +7737,48 @@
     "scheduled_at": "2026-12-09 08:30",
     "text": "Би трендээс хэлбэр хуулдаггүй, ямар хэрэгцээнд хариулж байгааг нь судалдаг.\n\nШинэ хэлбэрийг ашиглаж болно, гэхдээ брэндийн зан чанарыг түүнд сольж өгч болохгүй.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-225-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-09T19:08:10.192821+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-09T19:08:10.192821+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 627,
     "scheduled_at": "2026-12-09 10:00",
     "text": "Gutter гэж юу вэ?\n\nХоёр багана эсвэл модуль хоорондын тогтмол завсар.\n\nGutter хэт бага бол блок нийлж харагдана, хэт их бол холбоо тасарна; body бичвэрийн хэмжээг эхлэх суурь болгож болно.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-09T19:08:10.192821+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-09T19:08:10.192821+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 382,
     "scheduled_at": "2026-12-09 13:00",
     "text": "Canva AI-ийн саналыг эхний хувилбар гэж хараарай.\n\nСанаануудыг зорилго, брэнд, хэрэглэгчийн хэрэгцээтэй тулгаж сонгоод гараар сайжруул.\n\nХурдан гарсан хувилбар бүр зөв шийдэл биш. Сонголтын шалтгаанаа тайлбарлаж чадаж байна уу?",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-09T19:08:10.192821+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-09T19:08:10.192821+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 628,
     "scheduled_at": "2026-12-09 16:00",
     "text": "Accessible color states: дизайнерын практик зөвлөгөө\n\nDefault, hover, active, disabled, error state бүрт өнгө болон ялгарлыг тусад нь шалга.\n\nDisabled state-ийг уншигдахгүй болтол бүдгэрүүлэхгүй; status-ийг label, дүрсэн тэмдгээр давхар илэрхийл.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-09T19:08:10.192821+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-09T19:08:10.192821+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 784,
     "scheduled_at": "2026-12-09 19:00",
     "text": "Дизайнерын байр суурь: Accessibility\n\nAccessibility бол нэмэлт feature бус сайн дизайн хийх суурь. ялгарал, keyboard, alt бичвэр, subtitle олон хэрэглэгчийн нөхцөлийг сайжруулна.\n\nBrief болон QA checklist-д accessibility-г эхнээс нь оруулж final дээр нөхөх ажлыг багасга.",
     "image_url": "https://images.pexels.com/photos/245032/pexels-photo-245032.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-09T19:08:10.192821+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-09T19:08:10.192821+08:00",
+    "processing_token": "b42b6c2e-259b-450f-a4ee-386ad1956b81",
+    "processing_at": "2026-12-09 19:08",
+    "attempted_at": "2026-12-09 19:08",
+    "publication_phase": "claimed"
   },
   {
     "id": 226,
