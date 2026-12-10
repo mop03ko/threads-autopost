@@ -7836,40 +7836,45 @@
     "scheduled_at": "2026-12-10 13:00",
     "text": "Magic Write ашиглахдаа “post бич” гэж ерөнхий prompt өгөхөөс зайлсхий.\n\nAudience, goal, tone, platform, урт, оруулах ба хориглох зүйлээ тодорхой бич. Дараа нь баримт, хэллэгээ human хяналт хий.\n\nТодорхой prompt илүү ашиглаж болох draft өгч, засварын хугацааг багасгана.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-10T23:57:56.234065+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-10T23:57:56.234065+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 630,
     "scheduled_at": "2026-12-10 16:00",
     "text": "Tap-target check: дизайнерын практик зөвлөгөө\n\nMobile interactive element бүрийн clickable area-г visual дүрсэн тэмдгээс нь том байлга.\n\nButton хоорондын зай, edge position, нэг гараар ашиглах нөхцөлийг prototype дээр бодитоор турш.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-10T23:57:56.234065+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-10T23:57:56.234065+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 785,
     "scheduled_at": "2026-12-10 19:00",
     "text": "Логоны задлан: Hidden-meaning logo\n\nДалд санаа логоны story-г сонирхолтой болгодог ч хэрэглэгч заавал тайлах албагүй. Үндсэн танигдалт нэгдүгээрт.\n\nДалд дүрсийг хассан ч брэндийн тэмдэг цэвэр, ялгарахуйц үлдэж байгаа эсэхээр концепцоо шүү.",
     "image_url": "https://images.pexels.com/photos/16698508/pexels-photo-16698508.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-10T23:57:56.234065+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-10T23:57:56.234065+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 228,
     "scheduled_at": "2026-12-10 20:30",
     "text": "Та creative block-оос гарахдаа юу хийдэг вэ?\n\nБи асуудлыг жижиг болгож, нэг constraint сонгоод 15 минутын турш муу хувилбарууд гаргадаг.\n\nБүтээлч түгжрэл заримдаа мэдээлэл дутсанаас, заримдаа сонголт хэт олноос үүсдэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-228-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-10T23:57:56.234065+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-10T23:57:56.234065+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 921,
     "scheduled_at": "2026-12-10 22:00",
     "text": "Киноны график дизайн: Spirited Away — Дүрсийн хялбаршуулалт\n\nЖижиг хар биет, цагаан mask зэрэг цэвэр silhouette нь детальгүй ч маш танигдах дүрсэн тэмдэг болдог.\n\nТуршаад үзээрэй: Character mark-ийг 32 px, нэг өнгө, дотоод detail-гүйгээр танигдах эсэхээр шалга.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/spirited-away-2001-ce8f0b92b736bda49435.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-10T23:57:56.234065+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-10T23:57:56.234065+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 229,
