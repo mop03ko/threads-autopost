@@ -7812,8 +7812,12 @@
     "scheduled_at": "2026-12-10 08:30",
     "text": "Би ижил салбараас гадна архитектур, кино, сав баглаа, байгалиас reference авдаг.\n\nТэр олон эх сурвалж, туршлага, хязгаарлалтыг шинэ холбоогоор нэгтгэхэд төрдөг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-227-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-10T09:33:23.385870+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-10T09:33:23.385870+08:00",
+    "processing_token": "54b92f41-869a-44bd-9d9a-cdea53546310",
+    "processing_at": "2026-12-10 09:33",
+    "attempted_at": "2026-12-10 09:33",
+    "publication_phase": "claimed"
   },
   {
     "id": 629,
