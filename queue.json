@@ -7914,8 +7914,12 @@
     "scheduled_at": "2026-12-11 16:00",
     "text": "Motion duration: дизайнерын практик зөвлөгөө\n\nЖижиг UI transition-ийг хурдан, том орон зайн хөдөлгөөнийг арай удаан байхаар шатлал тогтоо.\n\nAnimation хэт удаан бол саад, хэт хурдан бол ойлгомжгүй; 150–400 ms хүрээнд зорилгоор нь турш.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-11T16:01:44.636632+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-11T16:01:44.636632+08:00",
+    "processing_token": "764d1139-d965-4c95-b352-75dae1a2c486",
+    "processing_at": "2026-12-11 16:01",
+    "attempted_at": "2026-12-11 16:01",
+    "publication_phase": "claimed"
   },
   {
     "id": 786,
