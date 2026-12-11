@@ -7899,13 +7899,15 @@
     "scheduled_at": "2026-12-11 13:00",
     "text": "AI image үүсгэх prompt-д хэв маягаас өмнө scene-ээ тодорхойл.\n\nSubject, action, environment, зохиомж, lighting, өнгөний багц, aspect ratio гэсэн дарааллаар бич.\n\nScene тодорхой байвал AI зөвхөн гоё өнгө бус, хэрэглэхэд бэлэн композици гаргах магадлал нэмэгдэнэ.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-11T14:04:39.814982+08:00",
     "processing_token": "7aeca72a-ed82-49e1-a669-ebd862d21676",
     "processing_at": "2026-12-11 14:04",
     "attempted_at": "2026-12-11 14:04",
-    "publication_phase": "publishing",
-    "container_id": "17996416245110223"
+    "publication_phase": "published",
+    "container_id": "17996416245110223",
+    "threads_id": "18657083290021750",
+    "posted_at": "2026-12-11 14:04"
   },
   {
     "id": 632,
