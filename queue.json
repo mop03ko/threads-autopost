@@ -7929,24 +7929,27 @@
     "scheduled_at": "2026-12-11 19:00",
     "text": "Өнгөний задлан: Photo-derived palette\n\nГол зурагнаас өнгө авахад зохион байгуулалт ба photography байгалийн холбоотой болно. Eyedropper-ийн бүх өнгө өнгөний багц болох шаардлагагүй.\n\nЗургаас dominant, neutral, accent гурвыг ялгаж, ялгарал ба брэндийн нийцлийг дараа нь зас.",
     "image_url": "https://images.pexels.com/photos/9492916/pexels-photo-9492916.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-12T01:56:00.741609+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-12T01:56:00.741609+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 230,
     "scheduled_at": "2026-12-11 20:30",
     "text": "Хязгаарлалт бүтээлч байдлын дайсан биш; чиглэл.\n\nБи constraint бүрийг саад биш, дизайн шийдвэрийн эхлэл гэж хардаг.\n\nСонголт хэт олон болоход нэгийг нь хамгаалах шалтгаан сулрана.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-230-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-12T01:56:00.741609+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-12T01:56:00.741609+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 922,
     "scheduled_at": "2026-12-11 22:00",
     "text": "Киноны график дизайн: In the Mood for Love — Pattern layering\n\nХанын цаас, даавуу, хувцасны хээ зэрэг олон давталт scale-аараа ялгарч мөргөлдөхгүй.\n\nТуршаад үзээрэй: давталт хослуулахдаа жижиг, дунд, том гэсэн scale мэдээллийн эрэмбэ болон нэг shared өнгө ашигла.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/in-the-mood-for-love-2000-a9ae4689e7815b11ae4d.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-12T01:56:00.741609+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-12T01:56:00.741609+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 231,
