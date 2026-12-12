@@ -7980,13 +7980,15 @@
     "scheduled_at": "2026-12-12 13:00",
     "text": "AI-аар үүсгэсэн зургийн текстийг шууд ашиглахгүй бай.\n\nReadable word, лого, label, гарын хуруу, давтагдсан деталийг томруулж шалга. Текстээ Canva дээр тусад нь typeset хий.\n\nГараар хянасан деталь нь AI visual-ийг мэргэжлийн хэрэглээнд аюулгүй болгодог.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-12T14:03:46.888524+08:00",
     "processing_token": "dd8becdf-44b0-45fc-8704-41a87b4af970",
     "processing_at": "2026-12-12 14:03",
     "attempted_at": "2026-12-12 14:03",
-    "publication_phase": "publishing",
-    "container_id": "17996544702110223"
+    "publication_phase": "published",
+    "container_id": "17996544702110223",
+    "threads_id": "18256830721311491",
+    "posted_at": "2026-12-12 14:04"
   },
   {
     "id": 634,
