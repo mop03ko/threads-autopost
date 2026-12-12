@@ -7995,32 +7995,36 @@
     "scheduled_at": "2026-12-12 16:00",
     "text": "Easing: дизайнерын практик зөвлөгөө\n\nОбъект шууд тогтмол хурдтай явахын оронд acceleration, deceleration бүхий easing хэрэглэ.\n\nEase-out орж ирэх, ease-in гарах хөдөлгөөнд байгалийн мэдрэмж өгдөг ч системийн бүх motion-д нэг хэллэг барь.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-13T00:00:17.985903+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-13T00:00:17.985903+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 787,
     "scheduled_at": "2026-12-12 19:00",
     "text": "Үсгийн хэвийн задлан: Multilingual typography\n\nМонгол кирилл, латин, тоо, тэмдэглэгээний glyph чанар, жин, өндөр нэг фонтод зөрөх боломжтой.\n\nБодит хоёр хэлтэй copy, bold, italic, punctuation дээр фонтоо туршиж орлуулах glyph-ийг илрүүл.",
     "image_url": "https://images.pexels.com/photos/38352191/pexels-photo-38352191.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-13T00:00:17.985903+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-13T00:00:17.985903+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 232,
     "scheduled_at": "2026-12-12 20:30",
     "text": "Таны портфолиод үлдэх ёстой хамгийн чухал гурван ажил аль нь вэ?\n\nБи ажил бүрээс “энэ миний ямар чадварыг нотолж байна?” гэж асуудаг.\n\nШийдвэр гаргахдаа, сонгосон цөөн ажил таны түвшин, чиглэл, сэтгэлгээг илүү тод харуулж чадна.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-232-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-13T00:00:17.985903+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-13T00:00:17.985903+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 923,
     "scheduled_at": "2026-12-12 22:00",
     "text": "Киноны график дизайн: Harry Potter — Мараудерын газрын зураг\n\nSepia өнгөний багц, footprint дүрсэн тэмдэг, hand-lettered label нь мэдээллийг playful navigation graphic болгодог.\n\nТуршаад үзээрэй: Interactive map-д route, label, legend-ээ нэг illustration хэв маягаар нэгтгэ.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/harry-potter-and-the-prisoner-of-azkaban-2004-57b0acd958cec0e492fe.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-13T00:00:17.985903+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-13T00:00:17.985903+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 233,
