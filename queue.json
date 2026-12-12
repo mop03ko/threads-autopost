@@ -7956,8 +7956,12 @@
     "scheduled_at": "2026-12-12 08:30",
     "text": "Би загвар, component, checklist ашигладаг ч концепцыг автоматжуулдаггүй.\n\nДавтагдах шийдвэрээ систем болгож, чухал шийдвэрт цагаа үлдээх тухай.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-231-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-12T09:26:32.056655+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-12T09:26:32.056655+08:00",
+    "processing_token": "1f95e59a-82a5-451a-ad55-4609e23a162b",
+    "processing_at": "2026-12-12 09:26",
+    "attempted_at": "2026-12-12 09:26",
+    "publication_phase": "claimed"
   },
   {
     "id": 633,
