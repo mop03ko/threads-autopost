@@ -8049,13 +8049,15 @@
     "scheduled_at": "2026-12-13 13:00",
     "text": "Canva export хийхдээ PNG ба JPG-ийн ялгааг зорилгоор сонго.\n\nTransparency, sharp бичвэр, graphic shape хэрэгтэй бол PNG; photo-heavy, жижиг файл хэрэгтэй бол JPG турш.\n\nЗөв format нь харагдах чанарыг хадгалж, шаардлагагүй том файл үүсгэхгүй.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-13T14:22:40.886345+08:00",
     "processing_token": "22e9f648-b627-424b-90d3-bba5e58057be",
     "processing_at": "2026-12-13 14:22",
     "attempted_at": "2026-12-13 14:22",
-    "publication_phase": "publishing",
-    "container_id": "17996740806110223"
+    "publication_phase": "published",
+    "container_id": "17996740806110223",
+    "threads_id": "17923725024498711",
+    "posted_at": "2026-12-13 14:22"
   },
   {
     "id": 636,
