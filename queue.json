@@ -8064,32 +8064,36 @@
     "scheduled_at": "2026-12-13 16:00",
     "text": "GIF optimization: дизайнерын практик зөвлөгөө\n\nFrame count, dimension, color count, dither-ийг бууруулж GIF файлын хэмжээг хяна.\n\nФото төвтэй урт animation-ийг GIF болгохгүй; MP4 эсвэл animated WebP-тай чанар, жинг харьцуул.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-13T23:49:15.706530+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-13T23:49:15.706530+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 788,
     "scheduled_at": "2026-12-13 19:00",
     "text": "Постерын задлан: CTA poster\n\nCTA хэрэглэгч дараа нь юу хийхийг тодорхой хэлэх ёстой. “Дэлгэрэнгүй” гэх ерөнхий үг value-г сулруулна.\n\nAction verb, benefit, хугацааг цомхон бичиж CTA-г гарчгаас доогуур ч деталиас дээгүүр байрлуул.",
     "image_url": "https://images.pexels.com/photos/14466232/pexels-photo-14466232.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-13T23:49:15.706530+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-13T23:49:15.706530+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 234,
     "scheduled_at": "2026-12-13 20:30",
     "text": "Өсөлт зөвхөн шинэ tool сурсан тоогоор хэмжигдэхгүй.\n\nБи сар бүр нэг ажлаа эргэж хараад юуг одоо өөрөөр хийхээ тэмдэглэдэг.\n\nГар хурдан болсон ч шийдвэрийн чанар хэвэндээ үлдэж болно.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-234-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-13T23:49:15.706530+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-13T23:49:15.706530+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 924,
     "scheduled_at": "2026-12-13 22:00",
     "text": "Киноны график дизайн: Kill Bill — Split-screen grid\n\nFrame-ийг тэнцүү эсвэл purposefully unequal хэсэгт хувааснаар зэрэгцээ мэдээлэл нэг зохион байгуулалтад багтдаг.\n\nТуршаад үзээрэй: Carousel эсвэл comparison-д panel ratio, divider, reading order-оо эхэнд нь системчил.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/kill-bill-2003-404588aceb05d62e1e45.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-13T23:49:15.706530+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-13T23:49:15.706530+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 235,
