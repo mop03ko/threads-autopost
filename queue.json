@@ -8136,24 +8136,27 @@
     "scheduled_at": "2026-12-14 19:00",
     "text": "UI/UX задлан: Onboarding flow\n\nOnboarding бүх feature-ийг тайлбарлах биш, хэрэглэгчийг эхний амжилтад хүргэх ёстой. Урт slide sequence алгасагдана.\n\nContextual hint, progressive disclosure ашиглаж хамгийн чухал action-ыг бодитоор хийлгэ.",
     "image_url": "https://images.pexels.com/photos/27141304/pexels-photo-27141304.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-15T01:08:35.896056+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-15T01:08:35.896056+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 236,
     "scheduled_at": "2026-12-14 20:30",
     "text": "Танай багт дизайнер хамгийн эрт ямар үеэс оролцдог вэ?\n\nБи том шийдвэрийн өмнө холбогдох хүнээс constraint-ийг нь асуудаг.\n\nDeveloper, marketer, copywriter, product owner эрт оролцох тусам шийдэл бодит болдог.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-236-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-15T01:08:35.896056+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-15T01:08:35.896056+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 925,
     "scheduled_at": "2026-12-14 22:00",
     "text": "Киноны график дизайн: Sin City — Comic typography\n\nCondensed caps, speech-хэв маяг label, хүчтэй border нь дүрс ба бичвэрийг нэг panel system-д холбодог.\n\nТуршаад үзээрэй: бичвэр overlay-д фонт, balloon, border гурвыг ижил шугамын зузаан logic-т оруул.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/sin-city-2005-cf813626b616d52efe8a.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-15T01:08:35.896056+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-15T01:08:35.896056+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 237,
