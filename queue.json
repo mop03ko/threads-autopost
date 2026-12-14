@@ -8118,16 +8118,18 @@
     "scheduled_at": "2026-12-14 13:00",
     "text": "PDF Standard ба PDF Print-ийг сольж хэрэглэж болохгүй.\n\nEmail, screen хяналтад Standard; хэвлэх, өндөр чанар шаардсан үед Print сонго. Хэвлэлийн газрын шаардлагыг урьдчилж ав.\n\nOutput зорилготой нийцэхэд файл хэт томрохгүй, хэвлэлийн чанар ч алдагдахгүй.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-14T17:58:35.446159+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-14T17:58:35.446159+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 638,
     "scheduled_at": "2026-12-14 16:00",
     "text": "Video safe area: дизайнерын практик зөвлөгөө\n\nReel, Story, Shorts дээр username, caption, reaction, navigation дардаг бүсийг guide-аар тэмдэглэ.\n\nTitle, subtitle, лого, product-оо төвийн аюулгүй хэсэгт барьж, платформ бүрийн overlay preview хий.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-14T17:58:35.446159+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-14T17:58:35.446159+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 789,
