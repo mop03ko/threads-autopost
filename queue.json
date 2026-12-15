@@ -8199,24 +8199,27 @@
     "scheduled_at": "2026-12-15 19:00",
     "text": "Өмнө ба дараа: Logo хэмжээг зассан өөрчлөлт\n\nЛого хэт том байхад content бус эзэмшлийн тэмдэг хамгийн түрүүнд харагддаг. Сайн хувилбар танигдах хэмжээг хадгалж мэдээллийн эрэмбэд захирагдана.\n\nЛогог хамгийн бага танигдах хэмжээнд ойртуулж clear space-аар үнэ цэнийг нь хамгаал.",
     "image_url": "https://images.pexels.com/photos/17744148/pexels-photo-17744148.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-16T05:28:40.763836+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-16T05:28:40.763836+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 238,
     "scheduled_at": "2026-12-15 20:30",
     "text": "AI санааг хурдан олшруулж чадна, харин зөв асуудлыг сонгохыг дизайнерын өмнөөс шийдэхгүй.\n\nБи AI-г эхний хувилбар, mood, copy exploration-д ашиглаад эцсийн шийдвэрээ өөрөө хамгаалдаг.\n\nХарахад өнгөлөг ч брэнд, хэрэглэгч, бодит constraint-тай холбоогүй байж болно.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-238-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-16T05:28:40.763836+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-16T05:28:40.763836+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 926,
     "scheduled_at": "2026-12-15 22:00",
     "text": "Киноны график дизайн: The Dark Knight — Condensed title hierarchy\n\nНарийн caps title, өргөн tracking, жижиг credit block нь poster дээр тайван authority бий болгодог.\n\nТуршаад үзээрэй: Poster type-д гарчгаа чанга, metadata-гаа нэг baseline торон бүтэц дээр нам ялгаралтай байрлуул.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/the-dark-knight-2008-c89afdd5666bdbaff3d2.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-16T05:28:40.763836+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-16T05:28:40.763836+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 239,
