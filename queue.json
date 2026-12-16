@@ -8250,8 +8250,12 @@
     "scheduled_at": "2026-12-16 13:00",
     "text": "Transparent арын дэвсгэр хэрэгтэй эсэхээ export-оос өмнө шийд.\n\nЛого, дүрсэн тэмдэг, cutout asset-д transparency ашигла; бүтэн poster-д шаардлагагүй бол арын дэвсгэрээ баталгаажуул.\n\nЗөв transparency asset-ийг олон суурь дээр цэвэрхэн дахин ашиглах боломж өгдөг.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-16T14:04:34.289772+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-16T14:04:34.289772+08:00",
+    "processing_token": "2fb8f900-7f7b-4a11-b577-f16c7d8461ac",
+    "processing_at": "2026-12-16 14:04",
+    "attempted_at": "2026-12-16 14:04",
+    "publication_phase": "claimed"
   },
   {
     "id": 642,
