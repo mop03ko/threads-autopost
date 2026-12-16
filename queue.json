@@ -8235,13 +8235,15 @@
     "scheduled_at": "2026-12-16 10:00",
     "text": "Asymmetry гэж юу вэ?\n\nЭлементүүд ижил бус боловч харааны жингээр тэнцвэртэй зохион байгуулалт.\n\nОрчин үеийн, динамик зохион байгуулалтад asymmetry үр дүнтэй; хүчтэй нэг объектын жинг олон жижиг элементээр нөхөж болно.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-16T11:11:19.746692+08:00",
     "processing_token": "e5e2a768-ef5c-49e8-a899-4b1acf19dff3",
     "processing_at": "2026-12-16 11:11",
     "attempted_at": "2026-12-16 11:11",
-    "publication_phase": "publishing",
-    "container_id": "17997222108110223"
+    "publication_phase": "published",
+    "container_id": "17997222108110223",
+    "threads_id": "18099551069705023",
+    "posted_at": "2026-12-16 11:11"
   },
   {
     "id": 389,
