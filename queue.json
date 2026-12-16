@@ -8265,24 +8265,30 @@
     "scheduled_at": "2026-12-16 16:00",
     "text": "Export codec: дизайнерын практик зөвлөгөө\n\nEditing master, хяналт, social delivery бүрт тохирох codec өөр байдаг.\n\nАрхив, alpha-д ProRes; өргөн түгээлтэд H.264/MP4 сонгож, платформын recompression-ийг турш.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-16T21:21:29.843336+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-16T21:21:29.843336+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 791,
     "scheduled_at": "2026-12-16 19:00",
     "text": "Дизайнерын байр суурь: Data visualization\n\nГрафик гоё харагдахаасаа өмнө үнэн зөв scale, хэрэглээний нөхцөл, label-тэй байх ёстой. Decoration data-г гуйвуулж болохгүй.\n\nChart type-ээ асуултаар сонгож, zero baseline, time range, source-оо ил тод харуул.",
     "image_url": "https://images.pexels.com/photos/1055731/pexels-photo-1055731.png?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-16T21:21:29.843336+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-16T21:21:29.843336+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 240,
     "scheduled_at": "2026-12-16 20:30",
     "text": "Та ажлын төлөвлөгөөндөө бодох цагийг тусад нь оруулдаг уу?\n\nБи концепц ажлын өмнө богино research, дараа нь завсарлага, тэгээд хяналт төлөвлөдөг.\n\nФайл нээлттэй биш үед ч тархи асуудлыг боловсруулж байдаг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-240-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-16T21:21:29.843336+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-16T21:21:29.843336+08:00",
+    "processing_token": "8fa5a7e8-d7c4-4cd2-a3b6-e04b862cddc5",
+    "processing_at": "2026-12-16 21:21",
+    "attempted_at": "2026-12-16 21:21",
+    "publication_phase": "claimed"
   },
   {
     "id": 927,
