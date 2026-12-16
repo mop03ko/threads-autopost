@@ -8298,13 +8298,15 @@
     "scheduled_at": "2026-12-16 22:00",
     "text": "Киноны график дизайн: Avatar — Na’vi typography cue\n\nНарийн, суналттай үсэг ба цэнхэр texture нь үндсэн title-ийг орчны хэлтэй холбодог.\n\nТуршаад үзээрэй: Display type-д texture нэмэхээс өмнө silhouette ба kerning-ийг төгс болго.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/avatar-2009-c957fefd863832959177.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-16T22:33:37.304306+08:00",
     "processing_token": "5393193e-0fd5-4c69-b35f-f049a8c6f355",
     "processing_at": "2026-12-16 22:33",
     "attempted_at": "2026-12-16 22:33",
-    "publication_phase": "publishing",
-    "container_id": "17997296229110223"
+    "publication_phase": "published",
+    "container_id": "17997296229110223",
+    "threads_id": "18124390040064504",
+    "posted_at": "2026-12-16 22:33"
   },
   {
     "id": 241,
