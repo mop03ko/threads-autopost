@@ -8367,24 +8367,27 @@
     "scheduled_at": "2026-12-17 19:00",
     "text": "Логоны задлан: Motion logo\n\nХөдөлгөөнт лого origin, transition, sound-аар брэндийн зан чанарыг илэрхийлж чадна. Зүгээр эргүүлэх нь систем биш.\n\nStatic логоны geometry-оос хөдөлгөөнөө гаргаж, 1 секунд дотор танигдах эхлэл, төгсгөлтэй болго.",
     "image_url": "https://images.pexels.com/photos/12902984/pexels-photo-12902984.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-17T23:43:34.365367+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-17T23:43:34.365367+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 242,
     "scheduled_at": "2026-12-17 20:30",
     "text": "Текст placeholder байх үед зохион байгуулалт бодитоор шалгагддаггүй.\n\nБи боломжтой бол бодит copy-тай эрт ажиллаж, урт ба богино хувилбарыг туршдаг.\n\nДизайн буруу биш мэт боловч мэдээлэл багтахгүй, утга тасарна.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-242-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-17T23:43:34.365367+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-17T23:43:34.365367+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 928,
     "scheduled_at": "2026-12-17 22:00",
     "text": "Киноны график дизайн: Inception — Улаан title accent\n\nСаарал-хөх зураг дотор улаан title ганц semantic focal layer болдог.\n\nТуршаад үзээрэй: Photography дээр brand color-оо жижиг боловч хамгийн өндөр ялгаралтай байрлалд хэрэглэ.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/inception-2010-047b0a9fa759bdb17c86.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-17T23:43:34.365367+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-17T23:43:34.365367+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 243,
