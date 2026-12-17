@@ -8352,13 +8352,15 @@
     "scheduled_at": "2026-12-17 16:00",
     "text": "Frame rate: дизайнерын практик зөвлөгөө\n\n24, 25, 30, 60 fps нь хөдөлгөөний мэдрэмж, гэрлийн орчин, файлын хэмжээнд нөлөөлнө.\n\nЭх footage-ийн frame rate-ийг дур мэдэн холихгүй; slow motion, timeline, delivery setting-ээ эхэнд тохир.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-17T16:16:43.028944+08:00",
     "processing_token": "76a5e62a-de57-40df-b12b-d6131ec735b9",
     "processing_at": "2026-12-17 16:16",
     "attempted_at": "2026-12-17 16:16",
-    "publication_phase": "publishing",
-    "container_id": "17997398481110223"
+    "publication_phase": "published",
+    "container_id": "17997398481110223",
+    "threads_id": "17885965077627863",
+    "posted_at": "2026-12-17 16:17"
   },
   {
     "id": 792,
