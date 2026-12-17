@@ -8313,16 +8313,21 @@
     "scheduled_at": "2026-12-17 08:30",
     "text": "Би critique хийхдээ зорилго, ажиглалт, нөлөө, санал гэсэн дараалал ашигладаг.\n\n“Надад таалагдахгүй” гэхээс илүү зорилготой харьцуулж, ажиглалтаа тодорхой хэлэх хэрэгтэй.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-241-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-17T10:39:49.858725+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-17T10:39:49.858725+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 643,
     "scheduled_at": "2026-12-17 10:00",
     "text": "Rhythm гэж юу вэ?\n\nХэмжээ, зай, өнгө, дүрсийн давталтаас үүсэх харааны хэмнэл.\n\nCard, carousel, editorial зохион байгуулалтад rhythm тогтоогоод нэг цэгт санаатай өөрчилбөл анхаарал татна.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-17T10:39:49.858725+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-17T10:39:49.858725+08:00",
+    "processing_token": "6b9f50d8-0797-4ffc-bf40-7898b2be5114",
+    "processing_at": "2026-12-17 10:39",
+    "attempted_at": "2026-12-17 10:39",
+    "publication_phase": "claimed"
   },
   {
     "id": 390,
