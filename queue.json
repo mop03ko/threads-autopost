@@ -8322,13 +8322,15 @@
     "scheduled_at": "2026-12-17 10:00",
     "text": "Rhythm гэж юу вэ?\n\nХэмжээ, зай, өнгө, дүрсийн давталтаас үүсэх харааны хэмнэл.\n\nCard, carousel, editorial зохион байгуулалтад rhythm тогтоогоод нэг цэгт санаатай өөрчилбөл анхаарал татна.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-17T10:39:49.858725+08:00",
     "processing_token": "6b9f50d8-0797-4ffc-bf40-7898b2be5114",
     "processing_at": "2026-12-17 10:39",
     "attempted_at": "2026-12-17 10:39",
-    "publication_phase": "publishing",
-    "container_id": "17997364581110223"
+    "publication_phase": "published",
+    "container_id": "17997364581110223",
+    "threads_id": "18122465657047751",
+    "posted_at": "2026-12-17 10:40"
   },
   {
     "id": 390,
