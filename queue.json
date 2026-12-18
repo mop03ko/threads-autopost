@@ -8394,16 +8394,21 @@
     "scheduled_at": "2026-12-18 08:30",
     "text": "Би metric-ийг зорилготой холбож байж өөрчлөлтийн үр дүнг дүгнэдэг.\n\nClick, completion, error, scroll зэрэг дохио дизайн хаана ажиллаж, хаана саад болж байгааг харуулдаг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-243-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-18T10:43:37.047815+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-18T10:43:37.047815+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 645,
     "scheduled_at": "2026-12-18 10:00",
     "text": "Repetition гэж юу вэ?\n\nӨнгө, shape, typography, spacing-ийг давтан ашиглаж нэгдэл үүсгэх зарчим.\n\nДавталт нь загвар шиг уйтгартай байх албагүй; тогтмол суурин дээр зураг, copy-г уян өөрчил.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-18T10:43:37.047815+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-18T10:43:37.047815+08:00",
+    "processing_token": "ad188af6-33eb-4022-8353-d3f91b06bfa5",
+    "processing_at": "2026-12-18 10:43",
+    "attempted_at": "2026-12-18 10:43",
+    "publication_phase": "claimed"
   },
   {
     "id": 391,
