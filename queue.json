@@ -8403,13 +8403,15 @@
     "scheduled_at": "2026-12-18 10:00",
     "text": "Repetition гэж юу вэ?\n\nӨнгө, shape, typography, spacing-ийг давтан ашиглаж нэгдэл үүсгэх зарчим.\n\nДавталт нь загвар шиг уйтгартай байх албагүй; тогтмол суурин дээр зураг, copy-г уян өөрчил.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-18T10:43:37.047815+08:00",
     "processing_token": "ad188af6-33eb-4022-8353-d3f91b06bfa5",
     "processing_at": "2026-12-18 10:43",
     "attempted_at": "2026-12-18 10:43",
-    "publication_phase": "publishing",
-    "container_id": "17997481128110223"
+    "publication_phase": "published",
+    "container_id": "17997481128110223",
+    "threads_id": "17921484759552227",
+    "posted_at": "2026-12-18 10:43"
   },
   {
     "id": 391,
