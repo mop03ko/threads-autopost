@@ -8418,13 +8418,15 @@
     "scheduled_at": "2026-12-18 13:00",
     "text": "Social media export-оо утсан дээр заавал нээж үз.\n\nFeed preview, full-screen view, dark mode орчинд бичвэр хэмжээ, color, crop, CTA-г шалга.\n\nEditor-ийн том дэлгэц дээр харагдаагүй асуудал бодит хэрэглээнд ингэж илэрдэг.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-18T13:48:40.238933+08:00",
     "processing_token": "cd3c82d9-2fc7-4284-bec7-c3b1dbe553b6",
     "processing_at": "2026-12-18 13:48",
     "attempted_at": "2026-12-18 13:48",
-    "publication_phase": "publishing",
-    "container_id": "17997493902110223"
+    "publication_phase": "published",
+    "container_id": "17997493902110223",
+    "threads_id": "18141232225653090",
+    "posted_at": "2026-12-18 13:48"
   },
   {
     "id": 646,
