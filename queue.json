@@ -8433,8 +8433,12 @@
     "scheduled_at": "2026-12-18 16:00",
     "text": "Audio level: дизайнерын практик зөвлөгөө\n\nVoice, music, effect-ийн loudness-ийг peak meter бус нийт сонсогдох түвшнээр тэнцүүл.\n\nХямд speaker, утас, чихэвч дээр туршиж, voice-г music дарж байгаа эсэх болон clipping-ийг шалга.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-18T16:53:24.026040+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-18T16:53:24.026040+08:00",
+    "processing_token": "a46c2998-33ac-4ea8-9a8a-ba4305dc34f9",
+    "processing_at": "2026-12-18 16:53",
+    "attempted_at": "2026-12-18 16:53",
+    "publication_phase": "claimed"
   },
   {
     "id": 793,
