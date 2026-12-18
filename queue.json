@@ -8448,24 +8448,30 @@
     "scheduled_at": "2026-12-18 19:00",
     "text": "Өнгөний задлан: Dark-mode color\n\nDark mode нь цагааныг хар болгох энгийн inversion биш. Saturated өнгө хар фон дээр хэт гэрэлтэж, сүүдэр утгаа алдана.\n\nSurface түвшин, бичвэр opacity, accent saturation-ийг тусад нь тохируулж бүх state-ийг шалга.",
     "image_url": "https://images.pexels.com/photos/7605098/pexels-photo-7605098.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-18T22:53:59.254427+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-18T22:53:59.254427+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 244,
     "scheduled_at": "2026-12-18 20:30",
     "text": "Та prototype-оо танилцуулгад зориулдаг уу, суралцахад зориулдаг уу?\n\nБи хамгийн тодорхойгүй хэсгээ хамгийн түрүүнд prototype болгодог.\n\nFlow, timing, state, interaction-ыг зурагнаас өмнө мэдрэх боломж өгдөг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-244-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-18T22:53:59.254427+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-18T22:53:59.254427+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 929,
     "scheduled_at": "2026-12-18 22:00",
     "text": "Киноны график дизайн: The Grand Budapest Hotel — Packaging typography\n\nBox, label, ribbon, stamp дээр ижил serif, border, monogram давтагдаж жинхэнэ брэнд систем болдог.\n\nТуршаад үзээрэй: Packaging family-д логоноос гадна border, давталт, seal, label ratio-г стандартчил.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/the-grand-budapest-hotel-2014-bff2d9bf7302227ec1de.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-18T22:53:59.254427+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-18T22:53:59.254427+08:00",
+    "processing_token": "e28fca0c-366f-41dc-801a-38cf90d8a152",
+    "processing_at": "2026-12-18 22:54",
+    "attempted_at": "2026-12-18 22:54",
+    "publication_phase": "claimed"
   },
   {
     "id": 245,
