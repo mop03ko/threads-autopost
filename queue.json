@@ -8559,13 +8559,15 @@
     "scheduled_at": "2026-12-19 22:00",
     "text": "Киноны график дизайн: Mad Max: Fury Road — Weathered lettering\n\nЗэв, тоос, scratch texture нь title-ийн edge дээр сууж материалын мэдрэмж өгдөг.\n\nТуршаад үзээрэй: Texture-ээ бүх surface-д ижил хэмжээгээр бүү тавь; edge, сүүдэр, large display дээр төвлөрүүл.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/mad-max-fury-road-2015-b8a3508891aa6a6eebb3.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-19T22:43:41.015241+08:00",
     "processing_token": "ceedceec-b2d8-4c15-9c99-b28fb4e105a3",
     "processing_at": "2026-12-19 22:43",
     "attempted_at": "2026-12-19 22:43",
-    "publication_phase": "publishing",
-    "container_id": "17997630831110223"
+    "publication_phase": "published",
+    "container_id": "17997630831110223",
+    "threads_id": "18205663027376229",
+    "posted_at": "2026-12-19 22:44"
   },
   {
     "id": 247,
