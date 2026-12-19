@@ -8505,13 +8505,15 @@
     "scheduled_at": "2026-12-19 13:00",
     "text": "Alt бичвэр бол нэмэлт ажил биш, visual-ийн утгыг дамжуулах хэсэг.\n\nЗураг юу харуулж, тухайн контекстэд яагаад чухал болохыг товч бич. “Image of” гэж эхлэх шаардлагагүй.\n\nТодорхой alt бичвэр screen reader хэрэглэгчид мэдээллийг бүрэн ойлгоход тусална.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-19T13:39:09.474075+08:00",
     "processing_token": "3a2429ff-c427-487b-a21d-198ae05af45b",
     "processing_at": "2026-12-19 13:39",
     "attempted_at": "2026-12-19 13:39",
-    "publication_phase": "publishing",
-    "container_id": "17997591672110223"
+    "publication_phase": "published",
+    "container_id": "17997591672110223",
+    "threads_id": "18142585915785074",
+    "posted_at": "2026-12-19 13:39"
   },
   {
     "id": 648,
