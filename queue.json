@@ -8481,16 +8481,21 @@
     "scheduled_at": "2026-12-19 08:30",
     "text": "Би release-ээс өмнө design QA checklist-ээр бодит build-ийг үздэг.\n\nХөгжүүлсэн хувилбар дээр spacing, фонт, state, responsive behavior, content edge case-ийг шалгах хэрэгтэй.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-245-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-19T10:44:16.210027+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-19T10:44:16.210027+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 647,
     "scheduled_at": "2026-12-19 10:00",
     "text": "Contrast гэж юу вэ?\n\nХоёр элементийн өнгө, хэмжээ, хэлбэр, жингийн мэдэгдэхүйц ялгаа.\n\nЯлгарал бага зэрэг биш, тод байх үед мэдээллийн эрэмбэ үүснэ; accessibility болон брэндийн tone-ийг хамтад нь тооц.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-19T10:44:16.210027+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-19T10:44:16.210027+08:00",
+    "processing_token": "fb96ad7e-e48e-4042-a6b0-b1107245fecf",
+    "processing_at": "2026-12-19 10:44",
+    "attempted_at": "2026-12-19 10:44",
+    "publication_phase": "claimed"
   },
   {
     "id": 392,
