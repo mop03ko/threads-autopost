@@ -8520,8 +8520,12 @@
     "scheduled_at": "2026-12-19 16:00",
     "text": "Client feedback form: дизайнерын практик зөвлөгөө\n\n“Таалагдахгүй байна” гэдгийг зорилго, мессеж, audience, мэдээллийн эрэмбэ, өнгө гэсэн асуултаар задла.\n\nСаналыг screenshot дээр тархаахгүй; нэг document-д owner, priority, хугацаатай төвлөрүүл.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-19T16:41:36.481724+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-19T16:41:36.481724+08:00",
+    "processing_token": "7ce57184-3b65-4f5e-90aa-63aa5787faf0",
+    "processing_at": "2026-12-19 16:41",
+    "attempted_at": "2026-12-19 16:41",
+    "publication_phase": "claimed"
   },
   {
     "id": 794,
