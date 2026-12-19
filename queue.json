@@ -8544,13 +8544,15 @@
     "scheduled_at": "2026-12-19 20:30",
     "text": "Design system бүхнийг нэг хэлбэрт хүчээр оруулах ёсгүй.\n\nБи exception бүрийг шинэ дүрэм болгохоос өмнө давтамж, шалтгааныг нь шалгадаг.\n\nVariant олширч, аль нь зөв болохыг баг өөрөө мэдэхээ больдог.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-246-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-19T21:58:46.179458+08:00",
     "processing_token": "d085c9ea-e3bc-4244-b699-ebd287465cee",
     "processing_at": "2026-12-19 21:58",
     "attempted_at": "2026-12-19 21:58",
-    "publication_phase": "publishing",
-    "container_id": "17997626643110223"
+    "publication_phase": "published",
+    "container_id": "17997626643110223",
+    "threads_id": "17973701640227566",
+    "posted_at": "2026-12-19 21:59"
   },
   {
     "id": 930,
