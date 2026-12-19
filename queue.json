@@ -8535,16 +8535,21 @@
     "scheduled_at": "2026-12-19 19:00",
     "text": "Үсгийн хэвийн задлан: Expressive typography\n\nҮсгийг scale, rotation, distortion, repetition-оор image мэт ашиглахад мессежийн emotion хүчтэй болно. Уншилт бүрэн алдагдаж болохгүй.\n\nНэг гол үгэнд experimental treatment өгч, үлдсэн мэдээллийг тайван торон бүтэц дээр тогтоон balance үүсгэ.",
     "image_url": "https://images.pexels.com/photos/8965140/pexels-photo-8965140.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-19T21:58:46.179458+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-19T21:58:46.179458+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 246,
     "scheduled_at": "2026-12-19 20:30",
     "text": "Design system бүхнийг нэг хэлбэрт хүчээр оруулах ёсгүй.\n\nБи exception бүрийг шинэ дүрэм болгохоос өмнө давтамж, шалтгааныг нь шалгадаг.\n\nVariant олширч, аль нь зөв болохыг баг өөрөө мэдэхээ больдог.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-246-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-19T21:58:46.179458+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-19T21:58:46.179458+08:00",
+    "processing_token": "d085c9ea-e3bc-4244-b699-ebd287465cee",
+    "processing_at": "2026-12-19 21:58",
+    "attempted_at": "2026-12-19 21:58",
+    "publication_phase": "claimed"
   },
   {
     "id": 930,
