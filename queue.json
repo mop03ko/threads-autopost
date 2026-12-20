@@ -8622,13 +8622,15 @@
     "scheduled_at": "2026-12-20 19:00",
     "text": "Постерын задлан: Price-led poster\n\nҮнэ гол мессеж үед тоо, currency, өмнөх үнэ, нөхцөл зөв мэдээллийн эрэмбэтэй байх шаардлагатай. Бүх badge үнэ цэнийг тараана.\n\nНэг гол үнэ, нэг supporting нөхцөл үлдээж discount-ийг математик болон copy-гоор давхар шалга.",
     "image_url": "https://images.pexels.com/photos/11556402/pexels-photo-11556402.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-20T19:50:10.600443+08:00",
     "processing_token": "806f185c-6715-45a7-9800-e0900b6f7c30",
     "processing_at": "2026-12-20 19:50",
     "attempted_at": "2026-12-20 19:50",
-    "publication_phase": "publishing",
-    "container_id": "17997734223110223"
+    "publication_phase": "published",
+    "container_id": "17997734223110223",
+    "threads_id": "18398351035225813",
+    "posted_at": "2026-12-20 19:50"
   },
   {
     "id": 248,
