@@ -8613,16 +8613,21 @@
     "scheduled_at": "2026-12-20 16:00",
     "text": "Revision rounds: дизайнерын практик зөвлөгөө\n\nГэрээнд засварын үе, хамрах хүрээ, хугацаа, нэмэлт төлбөрийг тодорхой бич.\n\nНэг round-д нэгтгэсэн санал авахыг шаардаж, шийдвэр гаргагчийн баталгаагүй зөрүүтэй хүсэлтийг зогсоо.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-20T19:50:10.600443+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-20T19:50:10.600443+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 795,
     "scheduled_at": "2026-12-20 19:00",
     "text": "Постерын задлан: Price-led poster\n\nҮнэ гол мессеж үед тоо, currency, өмнөх үнэ, нөхцөл зөв мэдээллийн эрэмбэтэй байх шаардлагатай. Бүх badge үнэ цэнийг тараана.\n\nНэг гол үнэ, нэг supporting нөхцөл үлдээж discount-ийг математик болон copy-гоор давхар шалга.",
     "image_url": "https://images.pexels.com/photos/11556402/pexels-photo-11556402.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-20T19:50:10.600443+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-20T19:50:10.600443+08:00",
+    "processing_token": "806f185c-6715-45a7-9800-e0900b6f7c30",
+    "processing_at": "2026-12-20 19:50",
+    "attempted_at": "2026-12-20 19:50",
+    "publication_phase": "claimed"
   },
   {
     "id": 248,
