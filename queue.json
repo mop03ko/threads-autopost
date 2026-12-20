@@ -8574,8 +8574,12 @@
     "scheduled_at": "2026-12-20 08:30",
     "text": "Би хяналт бүрт zoom out, zoom in хоёр горимыг ээлжлүүлдэг.\n\nДизайн томоос жижиг рүү батлагдах ёстой: зорилго, бүтэц, мэдээллийн эрэмбэ, дараа нь polish.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-247-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-20T08:52:06.717071+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-20T08:52:06.717071+08:00",
+    "processing_token": "5523b643-b59e-46b3-b62a-53a103e41047",
+    "processing_at": "2026-12-20 08:52",
+    "attempted_at": "2026-12-20 08:52",
+    "publication_phase": "claimed"
   },
   {
     "id": 649,
