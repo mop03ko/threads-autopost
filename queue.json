@@ -8646,13 +8646,15 @@
     "scheduled_at": "2026-12-20 22:00",
     "text": "Киноны график дизайн: La La Land — Оддын pattern\n\nЖижиг гэрлийн цэг, deep blue gradient, silhouette нь хязгаарлагдмал element-ээр poster system бүтээдэг.\n\nТуршаад үзээрэй: арын дэвсгэр давталтаа focal subject-аас холдох тусам нягтралыг нь багасга.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/la-la-land-2016-eaa1240580ccd21862a6.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-20T22:15:27.609951+08:00",
     "processing_token": "774ff044-6471-4db9-983d-43eb3549579f",
     "processing_at": "2026-12-20 22:15",
     "attempted_at": "2026-12-20 22:15",
-    "publication_phase": "publishing",
-    "container_id": "17997748965110223"
+    "publication_phase": "published",
+    "container_id": "17997748965110223",
+    "threads_id": "18115012829348996",
+    "posted_at": "2026-12-20 22:15"
   },
   {
     "id": 249,
