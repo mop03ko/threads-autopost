@@ -8598,13 +8598,15 @@
     "scheduled_at": "2026-12-20 13:00",
     "text": "Accessibility check хийхдээ зөвхөн фонт хэмжээ бүү шалга.\n\nЯлгарал, reading order, link бичвэр, animation, caption, color-only meaning бүгдийг хамтад нь хяналт хий.\n\nОлон төрлийн хэрэглэгчийг тооцсон дизайн илүү ойлгомжтой, найдвартай болдог.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-20T13:32:00.163848+08:00",
     "processing_token": "3b5d6f3c-0f6b-49e8-bc37-70664e7e6dc3",
     "processing_at": "2026-12-20 13:32",
     "attempted_at": "2026-12-20 13:32",
-    "publication_phase": "publishing",
-    "container_id": "17997704934110223"
+    "publication_phase": "published",
+    "container_id": "17997704934110223",
+    "threads_id": "17963046924017810",
+    "posted_at": "2026-12-20 13:32"
   },
   {
     "id": 650,
