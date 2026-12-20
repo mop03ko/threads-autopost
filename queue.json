@@ -8637,16 +8637,21 @@
     "scheduled_at": "2026-12-20 20:30",
     "text": "Таны дизайныг логогүйгээр таних ямар шинж байдаг вэ?\n\nБи брэнд бүрт хамгаалах 2–3 visual signature тодорхойлдог.\n\nДавтагдах цөөн онцлогийг тогтвортой ашиглах нь илүү хүчтэй санамж үүсгэдэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-248-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-20T22:15:27.609951+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-20T22:15:27.609951+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 931,
     "scheduled_at": "2026-12-20 22:00",
     "text": "Киноны график дизайн: La La Land — Оддын pattern\n\nЖижиг гэрлийн цэг, deep blue gradient, silhouette нь хязгаарлагдмал element-ээр poster system бүтээдэг.\n\nТуршаад үзээрэй: арын дэвсгэр давталтаа focal subject-аас холдох тусам нягтралыг нь багасга.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/la-la-land-2016-eaa1240580ccd21862a6.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-20T22:15:27.609951+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-20T22:15:27.609951+08:00",
+    "processing_token": "774ff044-6471-4db9-983d-43eb3549579f",
+    "processing_at": "2026-12-20 22:15",
+    "attempted_at": "2026-12-20 22:15",
+    "publication_phase": "claimed"
   },
   {
     "id": 249,
