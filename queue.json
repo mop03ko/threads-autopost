@@ -8589,16 +8589,21 @@
     "scheduled_at": "2026-12-20 10:00",
     "text": "Proximity гэж юу вэ?\n\nХолбоотой элементүүдийг ойр, холбоогүйг хол байрлуулж утга бүлэглэх зарчим.\n\nLabel, үнэ, CTA, тайлбарын зайг нэг системээр баривал box, line нэмэлгүйгээр бүтэц ойлгогдоно.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-20T13:32:00.163848+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-20T13:32:00.163848+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 393,
     "scheduled_at": "2026-12-20 13:00",
     "text": "Accessibility check хийхдээ зөвхөн фонт хэмжээ бүү шалга.\n\nЯлгарал, reading order, link бичвэр, animation, caption, color-only meaning бүгдийг хамтад нь хяналт хий.\n\nОлон төрлийн хэрэглэгчийг тооцсон дизайн илүү ойлгомжтой, найдвартай болдог.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-20T13:32:00.163848+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-20T13:32:00.163848+08:00",
+    "processing_token": "3b5d6f3c-0f6b-49e8-bc37-70664e7e6dc3",
+    "processing_at": "2026-12-20 13:32",
+    "attempted_at": "2026-12-20 13:32",
+    "publication_phase": "claimed"
   },
   {
     "id": 650,
