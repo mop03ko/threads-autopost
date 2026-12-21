@@ -8709,8 +8709,12 @@
     "scheduled_at": "2026-12-21 19:00",
     "text": "UI/UX задлан: Dashboard hierarchy\n\nDashboard бүх тоог зэрэг харуулах бус, шийдвэр гаргахад хэрэгтэй KPI, trend, exception-ийг эрэмбэлнэ.\n\nНэг гол асуултад эхний дэлгэц хариулдаг болгоод деталийг drill-down руу шилжүүл.",
     "image_url": "https://images.pexels.com/photos/7709273/pexels-photo-7709273.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-21T19:42:26.497852+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-21T19:42:26.497852+08:00",
+    "processing_token": "ce8c7c53-f5cf-4480-b77b-565a30be2227",
+    "processing_at": "2026-12-21 19:42",
+    "attempted_at": "2026-12-21 19:42",
+    "publication_phase": "claimed"
   },
   {
     "id": 250,
