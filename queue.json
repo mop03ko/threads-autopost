@@ -8724,16 +8724,18 @@
     "scheduled_at": "2026-12-21 20:30",
     "text": "Яагаад гэдгийг тэмдэглээгүй шийдвэр хэдэн долоо хоногийн дараа дахин маргаан болдог.\n\nБи том өөрчлөлт бүрийн ард нэг өгүүлбэрийн reasoning үлдээдэг.\n\nШинэ хүн ирэхэд хуучин асуудлыг дахин нээж эхэлдэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-250-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-22T04:08:59.027644+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-22T04:08:59.027644+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 932,
     "scheduled_at": "2026-12-21 22:00",
     "text": "Киноны график дизайн: Arrival — Тайван sans typography\n\nЦэвэр sans, өргөн tracking, жижиг хэмжээ нь хүчтэй дүрсний доор мэдээллийг чимээгүй зохион байгуулдаг.\n\nТуршаад үзээрэй: концепц visual хүчтэй үед type-ээ өрсөлдүүлэхгүй; neutral family, generous spacing сонго.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/arrival-2016-d855d11f4d71a83c842e.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-22T04:08:59.027644+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-22T04:08:59.027644+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 251,
