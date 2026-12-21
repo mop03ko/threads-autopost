@@ -8694,8 +8694,12 @@
     "scheduled_at": "2026-12-21 16:00",
     "text": "Approval checkpoint: дизайнерын практик зөвлөгөө\n\nBrief, direction, draft, final гэсэн шат бүрт бичгээр зөвшөөрөл ав.\n\nБатлагдсан шат руу буцсан өөрчлөлтийг шинэ scope гэж ялгавал хугацаа, төсөв хамгаалагдана.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-21T16:41:22.253029+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-21T16:41:22.253029+08:00",
+    "processing_token": "9ab948f3-bed7-4c24-89da-29bb5004c5b8",
+    "processing_at": "2026-12-21 16:41",
+    "attempted_at": "2026-12-21 16:41",
+    "publication_phase": "claimed"
   },
   {
     "id": 796,
