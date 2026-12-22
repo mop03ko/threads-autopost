@@ -8790,24 +8790,27 @@
     "scheduled_at": "2026-12-22 19:00",
     "text": "Өмнө ба дараа: Whitespace нэмсэн өөрчлөлт\n\nБүх зайг контентоор дүүргэхэд хэрэглэгч бүлэг, дарааллыг ялгахгүй. Сайн хувилбар хоосон зайг active element болгон ашиглана.\n\nSection хоорондын зайг нэмээд card доторх related item-уудын зайг харьцангуй бага байлга.",
     "image_url": "https://images.pexels.com/photos/19847907/pexels-photo-19847907.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-23T01:04:20.972624+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-23T01:04:20.972624+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 252,
     "scheduled_at": "2026-12-22 20:30",
     "text": "Та final-аа илгээхийн өмнө хэр удаан завсарлага авдаг вэ?\n\nБи final хяналтаас өмнө боломжтой бол хэдэн цагийн зай авдаг.\n\nУдаан ширтэх тусам тархи алдааг хэвийн гэж хүлээж авдаг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-252-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-23T01:04:20.972624+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-23T01:04:20.972624+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 933,
     "scheduled_at": "2026-12-22 22:00",
     "text": "Киноны график дизайн: Moonlight — Жижиг lowercase title\n\nНимгэн, даруухан typography нь хөргийн сэтгэл хөдлөлийг булаахгүйгээр metadata layer болдог.\n\nТуршаад үзээрэй: Portrait-led design-д type хэмжээгээ content importance-аар бус visual competition-оор хэмж.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/moonlight-2016-58279a2059e19669fe45.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-23T01:04:20.972624+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-23T01:04:20.972624+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 253,
