@@ -8775,13 +8775,15 @@
     "scheduled_at": "2026-12-22 16:00",
     "text": "Decision log: дизайнерын практик зөвлөгөө\n\nЧухал өнгө, фонт, зохион байгуулалт, copy шийдвэр бүрийн шалтгаан, огноо, баталсан хүнийг тэмдэглэ.\n\nХэдэн долоо хоногийн дараа “яагаад ингэснийг” маргахын оронд баримттайгаар хурдан үргэлжлүүлнэ.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-22T16:41:32.031128+08:00",
     "processing_token": "00c97713-1d0c-417a-9eba-898b92f12a21",
     "processing_at": "2026-12-22 16:41",
     "attempted_at": "2026-12-22 16:41",
-    "publication_phase": "publishing",
-    "container_id": "17997930120110223"
+    "publication_phase": "published",
+    "container_id": "17997930120110223",
+    "threads_id": "17913399663333414",
+    "posted_at": "2026-12-22 16:41"
   },
   {
     "id": 797,
