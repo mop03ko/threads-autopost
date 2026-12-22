@@ -8742,16 +8742,21 @@
     "scheduled_at": "2026-12-22 08:30",
     "text": "Би өөрийн energy peak дээр концепц, хяналт хоёртоо цаг үлдээдэг.\n\nАнхаарал өндөр үед хэцүү шийдвэр, буурахад механик ажлаа хийх нь илүү үр дүнтэй.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-251-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-22T10:22:56.833766+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-22T10:22:56.833766+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 653,
     "scheduled_at": "2026-12-22 10:00",
     "text": "Gestalt similarity гэж юу вэ?\n\nӨнгө, хэлбэр, хэмжээ ижил зүйлсийг хүн нэг бүлэг гэж ойлгодог зарчим.\n\nИжил үйлдэлтэй button, нэг төрлийн мэдээллийн card-д ижил хэв маяг өг; өөр утгатайг санаатай ялга.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-22T10:22:56.833766+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-22T10:22:56.833766+08:00",
+    "processing_token": "03a60c9a-db0c-4c95-b4a3-47427654f97a",
+    "processing_at": "2026-12-22 10:23",
+    "attempted_at": "2026-12-22 10:23",
+    "publication_phase": "claimed"
   },
   {
     "id": 395,
