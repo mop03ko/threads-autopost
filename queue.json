@@ -8871,24 +8871,27 @@
     "scheduled_at": "2026-12-23 19:00",
     "text": "Дизайнерын байр суурь: Local identity\n\nҮндэсний element шууд наах нь local identity биш; хэл, rhythm, material, story-г гүн ойлгох хэрэгтэй. Cliché богино настай.\n\nТүүхэн утга, өнөөгийн хэрэглээ, audience-ийн харилцааг судалж бэлгэдлийг шинэ хэрэглээний нөхцөлд хүндэтгэлтэй хөрвүүл.",
     "image_url": "https://images.pexels.com/photos/16307279/pexels-photo-16307279.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-24T00:01:28.311099+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-24T00:01:28.311099+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 254,
     "scheduled_at": "2026-12-23 20:30",
     "text": "Туршилт бүр нийтлэхэд бэлэн бүтээл болох албагүй.\n\nБи client ажлаас тусдаа жижиг sandbox файлтай байдаг.\n\nТанил шийдэл рүү хурдан буцаж, шинэ зүйл сурах боломж хаагдана.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-254-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-24T00:01:28.311099+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-24T00:01:28.311099+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 934,
     "scheduled_at": "2026-12-23 22:00",
     "text": "Киноны график дизайн: Blade Runner 2049 — Holographic typography\n\nГэрэлтэй, translucent type ба signage нь арын дэвсгэртэй blend хийсэн ч edge ялгарлаар уншигдана.\n\nТуршаад үзээрэй: Transparent бичвэр overlay-д glow-оос гадна шугамын зузаан, blur, local ялгарал mask ашигла.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/blade-runner-2049-2017-0aec5262d35f5880ca2c.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-24T00:01:28.311099+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-24T00:01:28.311099+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 255,
