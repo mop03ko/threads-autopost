@@ -8856,13 +8856,15 @@
     "scheduled_at": "2026-12-23 16:00",
     "text": "Change request: дизайнерын практик зөвлөгөө\n\nБатлагдсан ажлын зорилго, хэмжээ, контент өөрчлөгдвөл тусдаа хүсэлт болгон бүртгэ.\n\nНөлөөлөх хугацаа, үнэ, файлуудыг тооцоод зөвшөөрсний дараа хэрэгжүүл; жижиг засвартай бүү холь.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-23T16:36:41.459818+08:00",
     "processing_token": "bccd8fc8-5e07-4c52-bde5-2c5feb5935ea",
     "processing_at": "2026-12-23 16:36",
     "attempted_at": "2026-12-23 16:36",
-    "publication_phase": "publishing",
-    "container_id": "17998045803110223"
+    "publication_phase": "published",
+    "container_id": "17998045803110223",
+    "threads_id": "18130949863906911",
+    "posted_at": "2026-12-23 16:36"
   },
   {
     "id": 798,
