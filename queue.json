@@ -8826,13 +8826,15 @@
     "scheduled_at": "2026-12-23 10:00",
     "text": "Gestalt closure гэж юу вэ?\n\nДүрс бүрэн зураагүй байсан ч тархи тасархай хэсгийг нэг бүхэл болгон нөхөж хардаг зарчим.\n\nМинимал лого, дүрсэн тэмдэгт closure ашиглаж болно; жижиг хэмжээнд үндсэн дүрс танигдах эсэхийг шалга.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-23T10:01:52.656867+08:00",
     "processing_token": "3ad70637-55e6-4ffb-8762-32542701ec31",
     "processing_at": "2026-12-23 10:01",
     "attempted_at": "2026-12-23 10:01",
-    "publication_phase": "publishing",
-    "container_id": "17998002447110223"
+    "publication_phase": "published",
+    "container_id": "17998002447110223",
+    "threads_id": "17916852567576189",
+    "posted_at": "2026-12-23 10:02"
   },
   {
     "id": 396,
