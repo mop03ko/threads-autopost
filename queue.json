@@ -8841,8 +8841,12 @@
     "scheduled_at": "2026-12-23 13:00",
     "text": "Color blindness-ийг тооцох хамгийн энгийн арга бол давхар дохио.\n\nУлаан/ногоон ялгааг дүрсэн тэмдэг, label, давталт, position-оор давхар илэрхийл. Grayscale дээр турш.\n\nМэдээлэл өнгөнөөс хамаарахгүй болохоор бүх хэрэглэгч ижил шийдвэр гаргаж чадна.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-23T14:26:27.708761+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-23T14:26:27.708761+08:00",
+    "processing_token": "c57bd8f7-d263-41f5-b65c-f13046fdd615",
+    "processing_at": "2026-12-23 14:26",
+    "attempted_at": "2026-12-23 14:26",
+    "publication_phase": "claimed"
   },
   {
     "id": 656,
