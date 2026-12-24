@@ -8946,24 +8946,30 @@
     "scheduled_at": "2026-12-24 19:00",
     "text": "Логоны задлан: Local-culture logo\n\nҮндэсний хээ, бичиг, бэлгэдэл брэндэд газар нутгийн хүчтэй identity өгдөг. Шууд хуулбарлах нь cliché, утгын алдаа үүсгэнэ.\n\nЭлементийн гарал, утгыг судалж, хэлбэрийн зарчмыг орчин үеийн хэрэглээнд дахин тайлбарла.",
     "image_url": "https://images.pexels.com/photos/9902807/pexels-photo-9902807.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-24T23:26:06.283006+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-24T23:26:06.283006+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 256,
     "scheduled_at": "2026-12-24 20:30",
     "text": "Та дизайны үнэ цэнийг үйлчлүүлэгчид юугаар тайлбарладаг вэ?\n\nБи ажлаа тайлбарлахдаа файл биш, шийдсэн асуудал ба бий болгосон үр дүнгээр ярьдаг.\n\nЗөв асуулт, хуримтлагдсан туршлага, буруу замаас зайлсхийсэн шийдвэр үр дүнд нөлөөлдөг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-256-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-24T23:26:06.283006+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-24T23:26:06.283006+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 935,
     "scheduled_at": "2026-12-24 22:00",
     "text": "Киноны график дизайн: Black Panther — Wakanda glyph system\n\nӨнцөгт тэмдэг, radial дүрсэн тэмдэг, нарийн line нь signage ба technology graphic-ийг нэг гэр бүл болгодог.\n\nТуршаад үзээрэй: Custom glyph хийхдээ 8px торон бүтэц, тогтсон angle, 2 шугамын зузаан weight-ээс хэтрэхгүй дүрэм ашигла.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/black-panther-2018-84c8d4a334f8b8c27764.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-24T23:26:06.283006+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-24T23:26:06.283006+08:00",
+    "processing_token": "bcdd9f0f-4502-49b9-ab89-454e1d890715",
+    "processing_at": "2026-12-24 23:26",
+    "attempted_at": "2026-12-24 23:26",
+    "publication_phase": "claimed"
   },
   {
     "id": 257,
