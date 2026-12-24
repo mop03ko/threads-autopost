@@ -8964,13 +8964,15 @@
     "scheduled_at": "2026-12-24 22:00",
     "text": "Киноны график дизайн: Black Panther — Wakanda glyph system\n\nӨнцөгт тэмдэг, radial дүрсэн тэмдэг, нарийн line нь signage ба technology graphic-ийг нэг гэр бүл болгодог.\n\nТуршаад үзээрэй: Custom glyph хийхдээ 8px торон бүтэц, тогтсон angle, 2 шугамын зузаан weight-ээс хэтрэхгүй дүрэм ашигла.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/black-panther-2018-84c8d4a334f8b8c27764.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-24T23:26:06.283006+08:00",
     "processing_token": "bcdd9f0f-4502-49b9-ab89-454e1d890715",
     "processing_at": "2026-12-24 23:26",
     "attempted_at": "2026-12-24 23:26",
-    "publication_phase": "publishing",
-    "container_id": "17998184766110223"
+    "publication_phase": "published",
+    "container_id": "17998184766110223",
+    "threads_id": "18124825802089256",
+    "posted_at": "2026-12-24 23:26"
   },
   {
     "id": 257,
