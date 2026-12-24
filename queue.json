@@ -8898,8 +8898,12 @@
     "scheduled_at": "2026-12-24 08:30",
     "text": "Би “надад таалагдаж байна” биш, “энэ зорилгод ингэж үйлчилнэ” гэж ярьдаг.\n\nШийдвэрээ зорилго, хэрэглэгч, constraint-тай холбож тайлбарлаад шинэ нотолгоонд нээлттэй байхыг хэлнэ.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-255-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-24T09:35:57.279212+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-24T09:35:57.279212+08:00",
+    "processing_token": "8eb023d7-f0d9-43ad-996b-d63cfda8c1c1",
+    "processing_at": "2026-12-24 09:35",
+    "attempted_at": "2026-12-24 09:35",
+    "publication_phase": "claimed"
   },
   {
     "id": 657,
