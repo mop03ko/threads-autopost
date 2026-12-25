@@ -9012,13 +9012,15 @@
     "scheduled_at": "2026-12-25 16:00",
     "text": "Final archive: дизайнерын практик зөвлөгөө\n\nApproved source, export, brief, санал, license, фонт info-г нэг read-only архивт хадгал.\n\nArchive нэрэнд төсөл, огноо, final version оруулж, working file-оос тусгаарласнаар санамсаргүй overwrite-оос хамгаална.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-25T16:50:25.406971+08:00",
     "processing_token": "57552037-1945-455d-9fb8-140bfd93e8d2",
     "processing_at": "2026-12-25 16:50",
     "attempted_at": "2026-12-25 16:50",
-    "publication_phase": "publishing",
-    "container_id": "17998277640110223"
+    "publication_phase": "published",
+    "container_id": "17998277640110223",
+    "threads_id": "18132423067658625",
+    "posted_at": "2026-12-25 16:50"
   },
   {
     "id": 800,
