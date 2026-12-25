@@ -8979,8 +8979,12 @@
     "scheduled_at": "2026-12-25 08:30",
     "text": "Би энэ жилийн ажлуудаа үр дүн, сургамж, дараагийн алхам гэсэн гурван баганад хувааж хардаг.\n\nАмжилттай төсөл итгэл өгдөг; хэцүү төсөл арга барил өгдөг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-257-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-25T09:04:32.972015+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-25T09:04:32.972015+08:00",
+    "processing_token": "c4c764a4-5840-406d-96c5-0693b1391e39",
+    "processing_at": "2026-12-25 09:04",
+    "attempted_at": "2026-12-25 09:04",
+    "publication_phase": "claimed"
   },
   {
     "id": 659,
