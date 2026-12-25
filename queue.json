@@ -9017,7 +9017,8 @@
     "processing_token": "57552037-1945-455d-9fb8-140bfd93e8d2",
     "processing_at": "2026-12-25 16:50",
     "attempted_at": "2026-12-25 16:50",
-    "publication_phase": "claimed"
+    "publication_phase": "container_created",
+    "container_id": "17998277640110223"
   },
   {
     "id": 800,
