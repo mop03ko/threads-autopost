@@ -9050,7 +9050,8 @@
     "processing_token": "d8258a9d-ca13-4571-aa2e-fcaa2d55dc6b",
     "processing_at": "2026-12-25 23:15",
     "attempted_at": "2026-12-25 23:15",
-    "publication_phase": "claimed"
+    "publication_phase": "container_created",
+    "container_id": "17998313028110223"
   },
   {
     "id": 259,
