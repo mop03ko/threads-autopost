@@ -9065,7 +9065,8 @@
     "processing_token": "cffb8058-e7cf-42e4-bdb5-3921e3de2588",
     "processing_at": "2026-12-26 08:39",
     "attempted_at": "2026-12-26 08:39",
-    "publication_phase": "claimed"
+    "publication_phase": "container_created",
+    "container_id": "17998352979110223"
   },
   {
     "id": 661,
