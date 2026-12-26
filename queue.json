@@ -9093,8 +9093,12 @@
     "scheduled_at": "2026-12-26 16:00",
     "text": "Source cleanup: дизайнерын практик зөвлөгөө\n\nFinal эх файлаас unused layer, hidden draft, duplicate asset, empty swatch, broken link-ийг цэвэрлэ.\n\nLayer, artboard, component-оо ойлгомжтой нэрлэж, дараагийн дизайнер 10 минутанд бүтцийг ойлгодог болго.",
     "image_url": null,
-    "status": "pending",
-    "synced_at": "2026-12-26T16:28:28.095191+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-26T16:28:28.095191+08:00",
+    "processing_token": "4f4a18f4-0d4a-4fc0-8d58-d39ba68acab9",
+    "processing_at": "2026-12-26 16:28",
+    "attempted_at": "2026-12-26 16:28",
+    "publication_phase": "claimed"
   },
   {
     "id": 801,
