@@ -9060,8 +9060,12 @@
     "scheduled_at": "2026-12-26 08:30",
     "text": "Design system бүхнийг нэг хэлбэрт хүчээр оруулах ёсгүй.\n\nДавтагдах асуудлыг стандартчилж, үнэхээр онцгой нөхцөлд ухамсартай уян хатан байх хэрэгтэй.\n\nБи exception бүрийг шинэ дүрэм болгохоос өмнө давтамж, шалтгааныг нь шалгадаг. Таны system дээр хамгийн олон variant-тай компонент аль нь вэ?",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-259-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-26T08:39:33.476658+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-26T08:39:33.476658+08:00",
+    "processing_token": "cffb8058-e7cf-42e4-bdb5-3921e3de2588",
+    "processing_at": "2026-12-26 08:39",
+    "attempted_at": "2026-12-26 08:39",
+    "publication_phase": "claimed"
   },
   {
     "id": 661,
