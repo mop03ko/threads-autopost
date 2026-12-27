@@ -9170,7 +9170,8 @@
     "processing_token": "adce856f-08b1-4484-9623-3fab45681d95",
     "processing_at": "2026-12-27 14:22",
     "attempted_at": "2026-12-27 14:22",
-    "publication_phase": "claimed"
+    "publication_phase": "container_created",
+    "container_id": "17998484400110223"
   },
   {
     "id": 664,
