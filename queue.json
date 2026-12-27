@@ -9180,13 +9180,15 @@
     "scheduled_at": "2026-12-27 16:00",
     "text": "Metadata cleanup: дизайнерын практик зөвлөгөө\n\nЭкспортын файлд үлдэх author, GPS, camera, comment, thumbnail metadata-г хэрэгцээгээр шалга.\n\nНууцлалтай төслийн preview, stock эх, хувийн байршлын мэдээллийг нийтлэхээс өмнө устга.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-27T16:22:55.354332+08:00",
     "processing_token": "4de55433-0c94-4c7f-86fa-5471ac8ab3b9",
     "processing_at": "2026-12-27 16:22",
     "attempted_at": "2026-12-27 16:22",
-    "publication_phase": "publishing",
-    "container_id": "17998493721110223"
+    "publication_phase": "published",
+    "container_id": "17998493721110223",
+    "threads_id": "18097395401202121",
+    "posted_at": "2026-12-27 16:23"
   },
   {
     "id": 802,
