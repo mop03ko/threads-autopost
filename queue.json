@@ -9141,13 +9141,15 @@
     "scheduled_at": "2026-12-27 08:30",
     "text": "Би брэнд бүрт хамгаалах 2–3 visual signature тодорхойлдог.\n\nШийдвэр гаргахдаа, давтагдах цөөн онцлогийг тогтвортой ашиглах нь илүү хүчтэй санамж үүсгэдэг.\n\nТаны дизайныг логогүйгээр таних ямар шинж байдаг вэ?",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-261-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-27T09:53:35.277338+08:00",
     "processing_token": "343c1332-ffe5-4683-b14e-c2682c886294",
     "processing_at": "2026-12-27 09:53",
     "attempted_at": "2026-12-27 09:53",
-    "publication_phase": "publishing",
-    "container_id": "17998462884110223"
+    "publication_phase": "published",
+    "container_id": "17998462884110223",
+    "threads_id": "18117607213885214",
+    "posted_at": "2026-12-27 09:53"
   },
   {
     "id": 663,
