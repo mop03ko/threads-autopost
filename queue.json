@@ -9195,24 +9195,27 @@
     "scheduled_at": "2026-12-27 19:00",
     "text": "Постерын задлан: Outdoor-readability poster\n\nГадна самбарыг холоос, хөдөлгөөн дунд хэдхэн секунд хардаг. Жижиг деталь, урт URL, олон лого ажиллахгүй.\n\nБодит үзэх зайтай тэнцэх thumbnail дээр гарчиг, brand, action гурав үлдэж байгаа эсэхийг шалга.",
     "image_url": "https://images.pexels.com/photos/31376933/pexels-photo-31376933.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "pending",
-    "synced_at": "2026-12-27T23:31:18.682296+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-27T23:31:18.682296+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 262,
     "scheduled_at": "2026-12-27 20:30",
     "text": "Та “энгийн” ба “хоосон” дизайны ялгааг юугаар хэмждэг вэ?\n\nХэрэглэгчийн өмнөөс олон шийдвэрийг урьдчилж гаргасан учраас гаднаасаа амархан харагддаг.\n\nБи элемент хасах бүрдээ утга, үйлдэл, итгэлцэлд нөлөөлөх эсэхийг шалгадаг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-262-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-27T23:31:18.682296+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-27T23:31:18.682296+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 938,
     "scheduled_at": "2026-12-27 22:00",
     "text": "Киноны график дизайн: Dune — Custom title symmetry\n\nD, U, N, E үсгийг ижил дугуй module-оор бүтээж wordmark-ийг symbol шиг уншуулдаг.\n\nТуршаад үзээрэй: Custom lettering-д нэг base shape сонгоод rotation, crop, reflection-оор бүх glyph-ээ байгуул.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/dune-2021-333c76108523c218d8f0.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-27T23:31:18.682296+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-27T23:31:18.682296+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 263,
