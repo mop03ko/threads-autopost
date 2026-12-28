@@ -9279,16 +9279,18 @@
     "scheduled_at": "2026-12-28 20:30",
     "text": "Та хамгийн сайн дизайны шийдвэрээ өдрийн аль үед гаргадаг вэ?\n\nАнхаарал өндөр үед хэцүү шийдвэр, буурахад механик ажлаа хийх нь илүү үр дүнтэй.\n\nБи өөрийн energy peak дээр концепц, хяналт хоёртоо цаг үлдээдэг.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-264-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-29T05:25:46.550380+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-29T05:25:46.550380+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 939,
     "scheduled_at": "2026-12-28 22:00",
     "text": "Киноны график дизайн: Everything Everywhere All at Once — Multilingual typography\n\nӨөр бичгийн систем, фонт хэв маяг зэрэгцсэн ч baseline, alignment, color role-оор нэг зохиомж болдог.\n\nТуршаад үзээрэй: Multiscript зохион байгуулалтад фонтыг ижил харагдуулах бус x-height, weight, visual density-г тэнцүүл.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/everything-everywhere-all-at-once-2022-b0c259abc6fee1334954.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-29T05:25:46.550380+08:00"
+    "status": "skipped",
+    "synced_at": "2026-12-29T05:25:46.550380+08:00",
+    "note": "Хоцорсон пост: дахин товлох эсвэл гараар сонгоно."
   },
   {
     "id": 265,
