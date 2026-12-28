@@ -9264,13 +9264,15 @@
     "scheduled_at": "2026-12-28 19:00",
     "text": "UI/UX задлан: Microinteraction\n\nЖижиг motion, санал нь үйлдэл болсон, state өөрчлөгдсөн, system ажиллаж байгааг ойлгуулна. Зүгээр гоёл саад болдог.\n\nDuration, easing, sound-ыг action-ийн утгатай уялдуулж reduced-motion хувилбар бэлтгэ.",
     "image_url": "https://images.pexels.com/photos/3888149/pexels-photo-3888149.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-28T20:23:09.070036+08:00",
     "processing_token": "9c1d4634-e071-446e-b2a6-8901d823e020",
     "processing_at": "2026-12-28 20:23",
     "attempted_at": "2026-12-28 20:23",
-    "publication_phase": "publishing",
-    "container_id": "17998613496110223"
+    "publication_phase": "published",
+    "container_id": "17998613496110223",
+    "threads_id": "17930537049444446",
+    "posted_at": "2026-12-28 20:23"
   },
   {
     "id": 264,
