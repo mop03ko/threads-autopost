@@ -9339,13 +9339,15 @@
     "scheduled_at": "2026-12-29 19:00",
     "text": "Сайн дизайн буруу экспортлогдоход үр дүн нь өөрчлөгдөнө.\n\nХэмжээ, өнгөний профайл, шахалтыг платформ бүрд нь тохируулж, дараагийн файлаа танигдах нэрээр хадгал. Нийтэлсний дараах бодит харагдах байдлыг шалгах нь эх файлын харагдацаас дутахгүй чухал.",
     "image_url": "https://images.pexels.com/photos/7014506/pexels-photo-7014506.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-29T19:00:23.539086+08:00",
     "processing_token": "6126cbd9-281d-4a76-b8ec-86b07e37b3ab",
     "processing_at": "2026-12-29 19:00",
     "attempted_at": "2026-12-29 19:00",
-    "publication_phase": "publishing",
-    "container_id": "17998707939110223"
+    "publication_phase": "published",
+    "container_id": "17998707939110223",
+    "threads_id": "17871676596676612",
+    "posted_at": "2026-12-29 19:00"
   },
   {
     "id": 266,
