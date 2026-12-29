@@ -9354,8 +9354,12 @@
     "scheduled_at": "2026-12-29 20:30",
     "text": "Өөрийн хэв маягийг зөвхөн ашигладаг өнгө, фонтоор тодорхойлохгүй.\n\nДавтагддаг шийдвэр, сонирхдог асуудал, зориуд орхидог зүйлсээ бүтээлүүдээсээ харьцуулж үзээрэй. Таны ажилд өөрийн мэдэлгүй давтагддаг ямар шинж байдаг вэ?",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-266-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-29T20:30:21.099605+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-29T20:30:21.099605+08:00",
+    "processing_token": "57627ef8-f060-4c49-aece-90718beaa58f",
+    "processing_at": "2026-12-29 20:30",
+    "attempted_at": "2026-12-29 20:30",
+    "publication_phase": "claimed"
   },
   {
     "id": 940,
