@@ -1,0 +1,55 @@
+name: Threads чанар ба үр дүнгийн хяналт
+on:
+  schedule:
+    # Same scheduled slot +15 min, approximately 24h after prior day.
+    # UTC; Mongolia local = UTC+8. These jobs never publish.
+    - cron: '45 0,12 * * *'
+    - cron: '15 2,5,8,11,14 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/autopost-review.yml']
+permissions:
+  contents: read
+concurrency:
+  group: threads-autopost-review
+  cancel-in-progress: false
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      THREADS_TZ: Asia/Ulaanbaatar
+      THREADS_SHEET_ID: ${{ secrets.THREADS_SHEET_ID }}
+      THREADS_SHEET_GID: ${{ vars.THREADS_SHEET_GID || '1131908690' }}
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      THREADS_QUEUE_BRANCH: main
+      THREADS_DASHBOARD_SHEET_ID: ${{ secrets.THREADS_DASHBOARD_SHEET_ID }}
+      THREADS_DASHBOARD_PRIVATE_CONFIRMED: ${{ vars.THREADS_DASHBOARD_PRIVATE_CONFIRMED }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet -r requirements.txt
+      - name: Дараагийн 48 цагийн агуулгыг шалгах (нийтлэхгүй)
+        id: preflight
+        continue-on-error: true
+        run: python threads_post.py preflight --sync --hours 48 --check-images --json > "$RUNNER_TEMP/preflight.json"
+      - name: Хяналтын самбар, чанар болон зөвхөн унших Insights
+        env:
+          PREFLIGHT_OUTCOME: ${{ steps.preflight.outcome }}
+        run: |
+          args=(--lookback-days 28 --write-dashboard)
+          # No private metrics on the link-shared publication spreadsheet.
+          if [[ -n "$THREADS_DASHBOARD_SHEET_ID" && "$THREADS_DASHBOARD_PRIVATE_CONFIRMED" == "true" && "$THREADS_DASHBOARD_SHEET_ID" != "$THREADS_SHEET_ID" ]]; then
+            args+=(--collect-insights)
+          fi
+          if [[ "$PREFLIGHT_OUTCOME" == "success" && -s "$RUNNER_TEMP/preflight.json" ]]; then
+            args+=(--preflight-input "$RUNNER_TEMP/preflight.json")
+          fi
+          python autopost_report.py "${args[@]}"
+          if [[ "$PREFLIGHT_OUTCOME" != "success" ]]; then
+            echo '::warning::48 цагийн preflight амжилтгүй; Actions log шалгана уу.'
+          fi
