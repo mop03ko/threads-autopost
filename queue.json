@@ -9527,7 +9527,7 @@
     "processing_token": "110c75ad-86c3-4c3a-b1b4-504ce3d415a0",
     "processing_at": "2026-12-30 22:00",
     "attempted_at": "2026-12-30 22:00",
-    "publication_phase": "container_created",
+    "publication_phase": "publishing",
     "container_id": "17998826655110223",
     "metadata_requested": [
       "alt_text",
