@@ -9405,7 +9405,15 @@
     "processing_token": "f2140fbe-94e8-41ef-b47b-ff0f48435be4",
     "processing_at": "2026-12-30 10:00",
     "attempted_at": "2026-12-30 10:00",
-    "publication_phase": "claimed"
+    "publication_phase": "container_created",
+    "container_id": "17998770444110223",
+    "metadata_requested": [
+      "topic_tag"
+    ],
+    "metadata_sent": [
+      "topic_tag"
+    ],
+    "metadata_fallback_code": null
   },
   {
     "id": 403,
