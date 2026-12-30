@@ -9445,13 +9445,13 @@
     "scheduled_at": "2026-12-30 16:00",
     "text": "Дахин ашиглах загвар (Reusable template)\n\nПост, тайлан, зарын үндсэн байрлал, өнгө, фонтыг нэг мөр болго. Өөрчлөх шаардлагагүй элементийг түгжиж, солих зураг, гарчиг, үнэ зэрэгт тодорхой зай үлдээ.\n\nБагийнханд зөв хэрэглээний жишээ, экспортын зааврыг хамт өг.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-30T16:00:24.842863+08:00",
     "topic_tag": "Технологи",
     "processing_token": "8d66e32e-6020-42db-8e91-36d35717fb18",
     "processing_at": "2026-12-30 16:00",
     "attempted_at": "2026-12-30 16:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17998795203110223",
     "metadata_requested": [
       "topic_tag"
@@ -9459,7 +9459,9 @@
     "metadata_sent": [
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18130567565514529",
+    "posted_at": "2026-12-30 16:00"
   },
   {
     "id": 805,
