@@ -21,11 +21,16 @@ def movie_key(post):
     if headline.startswith('киноны график дизайн:'):
         headline = headline.split(':', 1)[1].strip()
     # Match a whole film title, including internal colons, before an editorial subtitle.
-    choices = sorted(((alias, item['key']) for item in catalog()['films']
+    choices = sorted(((alias, item['key'], item['year']) for item in catalog()['films']
                       for alias in item['aliases']), key=lambda pair: len(pair[0]), reverse=True)
-    for alias, key in choices:
+    for alias, key, year in choices:
         name = normalized(alias)
-        if headline == name or any(headline.startswith(name + sep) for sep in (':', ' —', ' –', ' -')):
+        # Exact catalog year in parentheses is a common editorial title form.
+        # A mismatched year cannot silently select a different poster.
+        versions = (name, f"{name} ({year})")
+        if any(headline == title or any(headline.startswith(title + sep)
+                                     for sep in (':', ' —', ' –', ' -'))
+               for title in versions):
             # This prop first appears in the third film, not the first installment.
             if key == 'harry-potter-2001' and ('мараудер' in text or 'marauder' in text):
                 return 'harry-potter-and-the-prisoner-of-azkaban-2004'

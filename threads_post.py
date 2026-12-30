@@ -37,6 +37,8 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 from publishing import merge_snapshot, run as run_publisher
+from api_errors import ThreadsAPIError
+from preflight import report as preflight_report
 from queue_store import remote_store
 
 try:
@@ -81,10 +83,10 @@ REFRESH_BEFORE_DAYS = 10     # Дуусахаас хэдэн хоногийн ө
 log = logging.getLogger("threads")
 
 
-def setup_logging(verbose: bool = False, persist: bool = True) -> None:
+def setup_logging(verbose: bool = False, persist: bool = True, stream=None) -> None:
     log.setLevel(logging.DEBUG if verbose else logging.INFO)
     fmt = logging.Formatter("%(asctime)s  %(levelname)-7s  %(message)s", "%Y-%m-%d %H:%M:%S")
-    sh = logging.StreamHandler(sys.stdout)
+    sh = logging.StreamHandler(stream or sys.stdout)
     sh.setFormatter(fmt)
     log.addHandler(sh)
     if persist:
@@ -148,21 +150,37 @@ def parse_local(text: str) -> datetime:
 
 
 def api(method: str, url: str, **kwargs) -> dict:
-    """HTTP дуудлага хийж, алдааг ойлгомжтой болгоно."""
+    """Classify a Threads API failure without logging raw credentials or response bodies."""
     try:
-        resp = requests.request(method, url, timeout=45, **kwargs)
-    except requests.RequestException as exc:
-        raise RuntimeError("API сүлжээний алдаа (хүсэлтийн нууц мэдээллийг нуув).") from exc
+        timeout = kwargs.pop("timeout", 45)
+        resp = requests.request(method, url, timeout=timeout, **kwargs)
+    except requests.RequestException:
+        raise ThreadsAPIError("network") from None
 
+    try:
+        retry_after = float(resp.headers.get("Retry-After", ""))
+        if not 0 <= retry_after < 86400:
+            retry_after = None
+    except (AttributeError, TypeError, ValueError):
+        try:
+            from email.utils import parsedate_to_datetime
+            retry_at = parsedate_to_datetime(resp.headers.get("Retry-After", ""))
+            retry_after = max(0, (retry_at - datetime.now(retry_at.tzinfo)).total_seconds())
+        except (AttributeError, TypeError, ValueError, OverflowError):
+            retry_after = None
     try:
         data = resp.json()
     except ValueError:
-        raise RuntimeError(f"JSON биш хариу ирлээ (HTTP {resp.status_code})")
-
+        raise ThreadsAPIError("non_json", http_status=resp.status_code,
+                              retry_after=retry_after) from None
+    if not isinstance(data, dict):
+        raise ThreadsAPIError("unexpected_response", http_status=resp.status_code)
     if resp.status_code >= 400 or "error" in data:
         err = data.get("error", {})
-        code = err.get("code")
-        raise RuntimeError(f"API алдаа (HTTP {resp.status_code}, код {code})")
+        err = err if isinstance(err, dict) else {}
+        raise ThreadsAPIError("meta_api", http_status=resp.status_code,
+                              meta_code=err.get("code"), meta_subcode=err.get("error_subcode"),
+                              retry_after=retry_after)
     return data
 
 
@@ -454,8 +472,13 @@ def selected_sheet(session, base):
     return min(sheets, key=lambda s: s.get("index", 0))
 
 
-def parse_sheet_rows(fieldnames, records):
-    """Validate the entire source before any queue mutation. Never silently drop rows."""
+def parse_sheet_rows(fieldnames, records, isolate_content=False):
+    """Reject malformed identities/times/states globally; isolate only identifiable content.
+
+    Strict mode remains the default for callers that require full content validation.
+    Live synchronization preserves malformed content with its real ID/time/status;
+    publication preflight blocks that row alone until corrected.
+    """
     def pick(*names):
         matches = [f for f in fieldnames if str(f or "").strip().lower() in names]
         if len(matches) > 1:
@@ -468,6 +491,8 @@ def parse_sheet_rows(fieldnames, records):
         "text": pick("бичвэр", "text", "пост"),
         "image_url": pick("зургийн_холбоос", "зургийн холбоос", "image_url", "зураг"),
         "status": pick("төлөв", "status"),
+        "alt_text": pick("alt_text", "зургийн_тайлбар", "зургийн тайлбар"),
+        "topic_tag": pick("topic_tag", "сэдэв"),
     }
     if any(columns[k] is None for k in ("id", "scheduled_at", "text", "status")):
         raise RuntimeError("Sheet-д id, огноо_цаг, бичвэр, төлөв багана шаардлагатай.")
@@ -487,20 +512,24 @@ def parse_sheet_rows(fieldnames, records):
             seen.add(item_id)
             when = parse_sheet_datetime(values["scheduled_at"])
             text = values["text"]
-            if not text:
+            if not text and not isolate_content:
                 raise ValueError("бичвэр хоосон")
             status = values["status"].lower()
             if status not in allowed:
                 raise ValueError("төлөв буруу эсвэл хоосон")
-            if status == "pending" and len(text) > MAX_CHARS:
+            if not isolate_content and status == "pending" and len(text) > MAX_CHARS:
                 raise ValueError("нийтлэх бичвэр 500 тэмдэгтээс урт")
-            if values["image_url"]:
+            if not isolate_content and values["image_url"]:
                 from urllib.parse import urlparse
                 image = urlparse(values["image_url"])
                 if image.scheme != "https" or not image.netloc:
                     raise ValueError("зургийн HTTPS холбоос буруу")
-            rows.append({"id": item_id, "scheduled_at": when, "text": text,
-                         "image_url": values["image_url"] or None, "status": status})
+            parsed = {"id": item_id, "scheduled_at": when, "text": text,
+                      "image_url": values["image_url"] or None, "status": status}
+            for field in ("alt_text", "topic_tag"):
+                if columns[field] is not None:
+                    parsed[field] = values[field] or None
+            rows.append(parsed)
         except (ValueError, InvalidOperation):
             errors.append(str(line))
     if errors:
@@ -538,7 +567,7 @@ def fetch_sheet_rows() -> list:
         response.encoding = "utf-8"
         reader = csv.DictReader(io.StringIO(response.text))
         headers, records = reader.fieldnames or [], list(reader)
-    return parse_sheet_rows(headers, records)
+    return parse_sheet_rows(headers, records, isolate_content=True)
 
 
 def google_sheet_session():
@@ -628,7 +657,7 @@ def update_google_sheet_status(queue: list) -> int:
 
     if len(rows) >= 10001:
         raise RuntimeError("Sheet 10000 мөрийн хязгаараас давсан байна.")
-    parse_sheet_rows(rows[0], [dict(zip(rows[0], row)) for row in rows[1:]])
+    parse_sheet_rows(rows[0], [dict(zip(rows[0], row)) for row in rows[1:]], isolate_content=True)
     headers = [str(value).strip().lower() for value in rows[0]]
     try:
         id_col = next(i for i, name in enumerate(headers) if name in ("id", "дугаар"))
@@ -863,6 +892,25 @@ def cmd_run(args) -> None:
     run_publisher(args, sys.modules[__name__])
 
 
+def cmd_preflight(args) -> None:
+    """Inspect a read-only local/Sheets snapshot; never write queue or call Meta."""
+    load_dotenv()
+    current = now()
+    queue = load_json(QUEUE_FILE, [])
+    if args.sync:
+        queue = merge_snapshot(queue, fetch_sheet_rows(), current.isoformat())
+    result = preflight_report(queue, current, sys.modules[__name__],
+                              hours=args.hours, check_images=args.check_images)
+    if args.json:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    else:
+        print(json.dumps(result["summary"], ensure_ascii=False))
+        for row in result["posts"]:
+            issues = ", ".join(issue["code"] for issue in row["issues"]) or "OK"
+            print(f"{row['id']} | {row['scheduled_at']} | {issues}")
+
+
+
 # ---------------------------------------------------------------- эхлэл
 
 def main() -> None:
@@ -897,6 +945,12 @@ def main() -> None:
     te = sub.add_parser("token-export", help="токеныг файлд бичих (CI)")
     te.add_argument("--out", default="token.txt")
 
+    pf = sub.add_parser("preflight", help="дараагийн постуудын чанарыг нийтлэлгүйгээр шалгах")
+    pf.add_argument("--sync", action="store_true", help="Sheets-ийг зөвхөн уншиж шалгах")
+    pf.add_argument("--hours", type=int, choices=range(1, 49), default=48, metavar="1–48")
+    pf.add_argument("--check-images", action="store_true", help="нийтийн баталгаатай хостын зургийн байтыг шалгах")
+    pf.add_argument("--json", action="store_true", help="машинаар унших JSON тайлан")
+
     rn = sub.add_parser("run", help="хугацаа болсон постуудыг нийтлэх")
     rn.add_argument("--live", action="store_true", help="бодитоор нийтлэх")
     rn.add_argument("--sync", action="store_true", help="эхлээд Google Sheet-ээс татах")
@@ -906,7 +960,9 @@ def main() -> None:
                     help="хоцорсон постыг ч нийтлэх (90 минутын хамгаалалтыг үл тоох)")
 
     args = ap.parse_args()
-    setup_logging(args.verbose, persist=not (args.cmd == "run" and not args.live))
+    read_only = args.cmd == "preflight" or (args.cmd == "run" and not args.live)
+    setup_logging(args.verbose, persist=not read_only,
+                  stream=sys.stderr if args.cmd == "preflight" and args.json else None)
 
     handlers = {
         "auth-url": cmd_auth_url,
@@ -922,6 +978,7 @@ def main() -> None:
         "token-export": cmd_token_export,
         "add": cmd_add,
         "run": cmd_run,
+        "preflight": cmd_preflight,
     }
     try:
         handlers[args.cmd](args)
