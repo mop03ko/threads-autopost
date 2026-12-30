@@ -9384,8 +9384,12 @@
     "scheduled_at": "2026-12-30 08:30",
     "text": "Туршилт болгон портфолиод орох албагүй.\n\nЗахиалгат ажлаасаа тусдаа жижиг файл үүсгээд шинэ хэрэгсэл, зохиомж эсвэл өнгөний шийдлийг турш. Үр дүнгээс илүү юу сурсан нь чухал.\n\nСүүлд Та ямар нэг зүйлийг зүгээр л сониуч зангаараа туршсан бэ?",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-267-32234951648.jpg",
-    "status": "pending",
-    "synced_at": "2026-12-30T08:30:21.985608+08:00"
+    "status": "processing",
+    "synced_at": "2026-12-30T08:30:21.985608+08:00",
+    "processing_token": "5f90e2bb-44c4-48ae-ad9b-d477e11f74aa",
+    "processing_at": "2026-12-30 08:30",
+    "attempted_at": "2026-12-30 08:30",
+    "publication_phase": "claimed"
   },
   {
     "id": 669,
