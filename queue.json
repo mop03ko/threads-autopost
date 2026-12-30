@@ -9451,7 +9451,7 @@
     "processing_token": "8d66e32e-6020-42db-8e91-36d35717fb18",
     "processing_at": "2026-12-30 16:00",
     "attempted_at": "2026-12-30 16:00",
-    "publication_phase": "container_created",
+    "publication_phase": "publishing",
     "container_id": "17998795203110223",
     "metadata_requested": [
       "topic_tag"
