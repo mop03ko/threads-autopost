@@ -9405,7 +9405,7 @@
     "processing_token": "f2140fbe-94e8-41ef-b47b-ff0f48435be4",
     "processing_at": "2026-12-30 10:00",
     "attempted_at": "2026-12-30 10:00",
-    "publication_phase": "container_created",
+    "publication_phase": "publishing",
     "container_id": "17998770444110223",
     "metadata_requested": [
       "topic_tag"
