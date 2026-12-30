@@ -9399,13 +9399,13 @@
     "scheduled_at": "2026-12-30 10:00",
     "text": "Alt text буюу зургийн тайлбар гэж юу вэ?\n\nДэлгэц уншигч ашигладаг хүнд зураг ямар утга илэрхийлж байгааг тайлбарлах богино бичвэр юм.\n\nМэдээлэлтэй зурагт гол утга, чухал бичвэрийг оруул. Вэбийн цэвэр чимэглэлийн зурагт alt=\"\" ашиглаж болно.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-30T10:00:44.847436+08:00",
     "topic_tag": "Хэрэглэгчийн туршлага",
     "processing_token": "f2140fbe-94e8-41ef-b47b-ff0f48435be4",
     "processing_at": "2026-12-30 10:00",
     "attempted_at": "2026-12-30 10:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17998770444110223",
     "metadata_requested": [
       "topic_tag"
@@ -9413,7 +9413,9 @@
     "metadata_sent": [
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18139882645869872",
+    "posted_at": "2026-12-30 10:01"
   },
   {
     "id": 403,
