@@ -9468,14 +9468,14 @@
     "scheduled_at": "2026-12-30 19:00",
     "text": "Цаг хугацаанаас үл хамаарах дизайн гэж юу вэ?\n\nЗорилго, харьцаа, үсгийн зохиомж, материалын шийдэл нь түр зуурын эффектээс илүү бат бөх үндэс болдог.\n\nБрэндийн үндсэн системийг тогтвортой байлгаж, трендийг зөвхөн кампанит ажлын дүрслэлд туршиж болно.",
     "image_url": "https://images.pexels.com/photos/5355641/pexels-photo-5355641.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1350&fit=crop",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-30T19:00:24.343421+08:00",
     "alt_text": "Цагаан гантиг мэт гадаргуу дээр DESIGN гэсэн хар үсэгтэй хавтан, доод хэсэгт хатаасан цэцэг.",
     "topic_tag": "Дизайн",
     "processing_token": "acb9d4a7-2cb1-4426-bddc-8ba8e67f103d",
     "processing_at": "2026-12-30 19:00",
     "attempted_at": "2026-12-30 19:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17998809639110223",
     "metadata_requested": [
       "alt_text",
@@ -9485,7 +9485,9 @@
       "alt_text",
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18108490640536961",
+    "posted_at": "2026-12-30 19:00"
   },
   {
     "id": 268,
