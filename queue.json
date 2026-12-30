@@ -9494,14 +9494,14 @@
     "scheduled_at": "2026-12-30 20:30",
     "text": "Дизайны шийдвэрээ хэзээ хамгаалах вэ?\n\nТухайн шийдэл зорилго, хэрэглэгчийн хэрэгцээ, бодит хязгаарлалттай нийцэж байвал учрыг нь тайлбарла. Харин шинэ нотолгоо гарвал шийдвэрээ эргэн харах нь зөв.\n\n«Надад таалагдаж байна» гэдэг нь дангаараа үндэслэл биш.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-268-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-30T20:30:26.797614+08:00",
     "alt_text": "Цонхны дэргэдэх ширээн дээр өнгөний модон шоо, тунгалаг өнгөт материал, дизайны гар ноорог, үзэг барьсан гар.",
     "topic_tag": "Ажлын тэмдэглэл",
     "processing_token": "45c0026b-84b5-4744-bc3b-dd4a7d790492",
     "processing_at": "2026-12-30 20:30",
     "attempted_at": "2026-12-30 20:30",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17998818570110223",
     "metadata_requested": [
       "alt_text",
@@ -9511,7 +9511,9 @@
       "alt_text",
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18119965553025656",
+    "posted_at": "2026-12-30 20:30"
   },
   {
     "id": 941,
