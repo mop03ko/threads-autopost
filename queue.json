@@ -9595,13 +9595,13 @@
     "scheduled_at": "2026-12-31 13:00",
     "text": "Өнөөдрийн хийсэн ажлаасаа нэг шийдвэрийг тэмдэглэж үлдээгээрэй.\n\nЮу ажилласан, юу ажиллаагүй, дараагийн удаа юуг өөрчлөх вэ? Эдгээрийг нэг өгүүлбэрээр бичихэд хангалттай.\n\nЖилийн эцэст жижиг тэмдэглэлүүд тань өөрийн ажлын туршлагын сан болно.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-31T13:00:23.678012+08:00",
     "topic_tag": "Ажлын тэмдэглэл",
     "processing_token": "327de0ed-4ac6-4c84-b3e5-4aa40f4ec8ae",
     "processing_at": "2026-12-31 13:00",
     "attempted_at": "2026-12-31 13:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17998894698110223",
     "metadata_requested": [
       "topic_tag"
@@ -9609,7 +9609,9 @@
     "metadata_sent": [
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18143035513810979",
+    "posted_at": "2026-12-31 13:00"
   },
   {
     "id": 672,
