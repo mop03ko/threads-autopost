@@ -9693,14 +9693,14 @@
     "scheduled_at": "2026-12-31 22:00",
     "text": "Киноны график дизайн: Poor Things: 2023\n\nВикторийн үеийн чимэглэлтэй үсэг, сийлбэр мэт хүрээ, ер бусын зай авалт нь хуучны хэвлэлийн мэдрэмжийг орчин үеийн зохиомжтой хослуулдаг.\n\nТүүхэн үсгийн хэвийг ашиглахдаа хэмжээ, хоосон зай, зохиомжийг шинэчлэн туршаарай.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/movie-posters/poor-things-2023-8e3b8f85c5d99ed4423a.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-31T22:00:27.296130+08:00",
     "alt_text": "Poor Things киноны үндсэн постер. Цэнхэр даашинзтай эмэгтэйн том хөрөг, доор нь чимэглэсэн нуман хаалга, баримал, жижиг дүрүүд, дээр POOR THINGS гэсэн гарчиг.",
     "topic_tag": "Киноны дизайн",
     "processing_token": "b7fcfd4b-2b11-4aea-a197-a1c91c1d11a0",
     "processing_at": "2026-12-31 22:00",
     "attempted_at": "2026-12-31 22:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17998945197110223",
     "metadata_requested": [
       "alt_text",
@@ -9710,7 +9710,9 @@
       "alt_text",
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "17937095031163896",
+    "posted_at": "2026-12-31 22:00"
   },
   {
     "id": 943,
