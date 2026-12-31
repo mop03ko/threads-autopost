@@ -9601,7 +9601,7 @@
     "processing_token": "327de0ed-4ac6-4c84-b3e5-4aa40f4ec8ae",
     "processing_at": "2026-12-31 13:00",
     "attempted_at": "2026-12-31 13:00",
-    "publication_phase": "container_created",
+    "publication_phase": "publishing",
     "container_id": "17998894698110223",
     "metadata_requested": [
       "topic_tag"
