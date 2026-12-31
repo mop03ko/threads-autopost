@@ -9553,7 +9553,7 @@
     "processing_token": "492435f7-0bfb-4797-ba51-79fc427f9a79",
     "processing_at": "2026-12-31 08:30",
     "attempted_at": "2026-12-31 08:30",
-    "publication_phase": "container_created",
+    "publication_phase": "publishing",
     "container_id": "17998872945110223",
     "metadata_requested": [
       "alt_text",
