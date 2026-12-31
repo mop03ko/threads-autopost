@@ -9546,14 +9546,14 @@
     "scheduled_at": "2026-12-31 08:30",
     "text": "Дизайны үнэ цэнийг файлын тоогоор хэмжихэд хэцүү.\n\nЯмар асуудлыг шийдсэн, хэрэглэгчид юу хялбар болсон, үйлчлүүлэгчид ямар үр дүн бий болгосныг тайлбарла. Үүнийг нотлох баримт байвал бүр сайн.\n\nТа ажлаа танилцуулахдаа хийсэн зүйлээ эсвэл шийдсэн асуудлаа түрүүлж ярьдаг уу?",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-269-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-31T08:30:25.068855+08:00",
     "alt_text": "Хөх ногоон геометрийн цаасан биет, зэс өнгийн шугам, дугуй дүрс болон шоонуудыг давхарласан цаасан дээр байрлуулжээ.",
     "topic_tag": "Дизайн",
     "processing_token": "492435f7-0bfb-4797-ba51-79fc427f9a79",
     "processing_at": "2026-12-31 08:30",
     "attempted_at": "2026-12-31 08:30",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17998872945110223",
     "metadata_requested": [
       "alt_text",
@@ -9563,7 +9563,9 @@
       "alt_text",
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18109208429648714",
+    "posted_at": "2026-12-31 08:30"
   },
   {
     "id": 671,
