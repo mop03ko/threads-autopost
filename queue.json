@@ -9667,14 +9667,14 @@
     "scheduled_at": "2026-12-31 20:30",
     "text": "2026 онд дизайны арга барилыг тань хамгийн их өөрчилсөн сургамж юу байв?\n\nЭнэ жилийн амжилттай болон хэцүү төслүүдээ эргэн харж, үр дүн, сургамж, дараагийн алхам гэсэн гурван хэсэгт тэмдэглээрэй.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/magnific-generated/post-270-32234951648.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2026-12-31T20:30:38.101203+08:00",
     "alt_text": "Хар хөх орчинд цагаан тунгалаг шоо, цэнхэр саарал бөөрөнхий чулуу, металл болон улбар шар геометрийн биетүүд өлгөгдсөн мэт зохиомжилжээ.",
     "topic_tag": "Ажлын тэмдэглэл",
     "processing_token": "80285823-d6fd-4205-83f1-66da92da93fc",
     "processing_at": "2026-12-31 20:30",
     "attempted_at": "2026-12-31 20:30",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17998934739110223",
     "metadata_requested": [
       "alt_text",
@@ -9684,7 +9684,9 @@
       "alt_text",
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18412860577207056",
+    "posted_at": "2026-12-31 20:30"
   },
   {
     "id": 942,
