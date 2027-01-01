@@ -9765,13 +9765,13 @@
     "scheduled_at": "2027-01-01 13:00",
     "text": "Хэрэглэгчийн судалгаанд «Ийм боломж хэрэгтэй юу?» гэж асуухад ихэнхдээ таамаг л авдаг.\n\nХарин «Та хамгийн сүүлд энэ ажлыг яаж хийсэн бэ? Аль хэсэг дээр гацсан бэ?» гэж асуувал бодит үйл явдал, хүндрэл илүү тодорхой болно.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2027-01-01T13:00:18.328197+08:00",
     "topic_tag": "Хэрэглэгчийн туршлага",
     "processing_token": "71dffa59-40b2-4f3a-99e0-8c13533c9d07",
     "processing_at": "2027-01-01 13:00",
     "attempted_at": "2027-01-01 13:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17999058168110223",
     "metadata_requested": [
       "topic_tag"
@@ -9779,7 +9779,9 @@
     "metadata_sent": [
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18669940399027463",
+    "posted_at": "2027-01-01 13:00"
   },
   {
     "id": 946,
