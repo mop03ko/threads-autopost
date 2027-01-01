@@ -9794,7 +9794,7 @@
     "processing_token": "d90c2814-32f3-4205-a598-45892872ca04",
     "processing_at": "2027-01-01 16:00",
     "attempted_at": "2027-01-01 16:00",
-    "publication_phase": "container_created",
+    "publication_phase": "publishing",
     "container_id": "17999085186110223",
     "metadata_requested": [
       "topic_tag"
