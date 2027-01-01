@@ -9788,13 +9788,13 @@
     "scheduled_at": "2027-01-01 16:00",
     "text": "Растер зураг шалгах хоёр арга:\n\n• Ашиглах бодит хэмжээгээр нь нээгээд нарийн дүрс, шахалтын мөрийг шалга.\n• Том сурталчилгааны зураг, жижиг бүтээгдэхүүний карт ижил файл шаардахгүйг тооц.\n\nЗөв хэмжээ сонгох нь чанар, ачаалах хугацаа хоёрт нөлөөлнө.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2027-01-01T16:00:24.628992+08:00",
     "topic_tag": "Технологи",
     "processing_token": "d90c2814-32f3-4205-a598-45892872ca04",
     "processing_at": "2027-01-01 16:00",
     "attempted_at": "2027-01-01 16:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17999085186110223",
     "metadata_requested": [
       "topic_tag"
@@ -9802,7 +9802,9 @@
     "metadata_sent": [
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "17923341750500256",
+    "posted_at": "2027-01-01 16:00"
   },
   {
     "id": 947,
