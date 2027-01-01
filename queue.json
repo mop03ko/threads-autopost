@@ -9818,7 +9818,7 @@
     "processing_token": "2722bcfa-15f9-414c-a27a-7dbfaa4c210e",
     "processing_at": "2027-01-01 19:00",
     "attempted_at": "2027-01-01 19:00",
-    "publication_phase": "container_created",
+    "publication_phase": "publishing",
     "container_id": "17999107911110223",
     "metadata_requested": [
       "alt_text",
