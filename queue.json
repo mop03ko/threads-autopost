@@ -9742,13 +9742,13 @@
     "scheduled_at": "2027-01-01 10:00",
     "text": "Товч дарсан ч юу ч болоогүй мэт санагдах үе бий.\n\nҮйлдлийн хариу (Feedback state) гэдэг нь хэрэглэгчид систем юу хийж байгааг ойлгуулах дохио юм. Уншиж байна, амжилттай, алдаа гарлаа гэсэн төлөв бүр тодорхой байвал дахин дарах эрсдэл багасна.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2027-01-01T10:00:17.423899+08:00",
     "topic_tag": "Хэрэглэгчийн туршлага",
     "processing_token": "a0ff37f1-e58f-40f3-91e1-71b3da2354cf",
     "processing_at": "2027-01-01 10:00",
     "attempted_at": "2027-01-01 10:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17999029215110223",
     "metadata_requested": [
       "topic_tag"
@@ -9756,7 +9756,9 @@
     "metadata_sent": [
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18160602820534862",
+    "posted_at": "2027-01-01 10:00"
   },
   {
     "id": 945,
