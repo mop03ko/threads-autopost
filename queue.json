@@ -9860,14 +9860,14 @@
     "scheduled_at": "2027-01-01 22:00",
     "text": "Логоо бүх зурагт байрлуулах нь брэндийн танигдах байдлыг дангаараа бүрдүүлэхгүй.\n\nӨнгө, фонт, зураг тайрах арга, бичвэрийн өнгө аяс зэрэг нь хамтдаа тогтвортой байх ёстой. Логогүйгээр нь харуулахад танай брэнд гэж танигдах уу?",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/editorial/2027/editorial-2027-949.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2027-01-01T22:00:18.703683+08:00",
     "alt_text": "Брэндийн тогтвортой байдал. Сошиал, веб, хэвлэлийн гурван загварт ижил улбар шар өнгө, бичвэрийн хэв маягийг харуулжээ.",
     "topic_tag": "Маркетинг",
     "processing_token": "a12f4d9e-f4c3-4191-af47-fc6bbe554282",
     "processing_at": "2027-01-01 22:00",
     "attempted_at": "2027-01-01 22:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17999144676110223",
     "metadata_requested": [
       "alt_text",
@@ -9877,7 +9877,9 @@
       "alt_text",
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18185640163435353",
+    "posted_at": "2027-01-01 22:00"
   },
   {
     "id": 950,
