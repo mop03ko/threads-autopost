@@ -9748,7 +9748,7 @@
     "processing_token": "a0ff37f1-e58f-40f3-91e1-71b3da2354cf",
     "processing_at": "2027-01-01 10:00",
     "attempted_at": "2027-01-01 10:00",
-    "publication_phase": "container_created",
+    "publication_phase": "publishing",
     "container_id": "17999029215110223",
     "metadata_requested": [
       "topic_tag"
