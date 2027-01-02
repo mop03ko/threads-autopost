@@ -10010,7 +10010,7 @@
     "processing_token": "0002bdea-a4ea-446a-9cb0-d0f3b78476ff",
     "processing_at": "2027-01-02 20:30",
     "attempted_at": "2027-01-02 20:30",
-    "publication_phase": "container_created",
+    "publication_phase": "publishing",
     "container_id": "17999348217110223",
     "metadata_requested": [
       "topic_tag"
