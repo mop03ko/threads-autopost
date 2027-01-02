@@ -10034,7 +10034,17 @@
     "processing_token": "d2b4ab0f-afc6-4b75-ad3e-1c8d1d05a71a",
     "processing_at": "2027-01-02 22:00",
     "attempted_at": "2027-01-02 22:00",
-    "publication_phase": "claimed"
+    "publication_phase": "container_created",
+    "container_id": "17999355135110223",
+    "metadata_requested": [
+      "alt_text",
+      "topic_tag"
+    ],
+    "metadata_sent": [
+      "alt_text",
+      "topic_tag"
+    ],
+    "metadata_fallback_code": null
   },
   {
     "id": 957,
