@@ -9978,14 +9978,14 @@
     "scheduled_at": "2027-01-02 19:00",
     "text": "«Final_final2» гэдэг нэр файлын хамгийн шинэ хувилбарыг ойлгуулахгүй.\n\nТөслийн нэр, материал, огноо, хувилбарыг ялгах нэг бүтэц ашигла. Жишээ: Brand_Poster_20270102_v03. Нэршлийн дүрэм багийн бүх хүнд ижил үйлчилнэ.",
     "image_url": "https://pub-3b83b4dbf30a4631a115cbd2336a731d.r2.dev/threads/posts/editorial/2027/editorial-2027-954.jpg",
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2027-01-02T19:00:18.971466+08:00",
     "alt_text": "Файлыг зөв нэрлэх. v01, v02, v03 гэсэн гурван файл, төслийн нэр, огноо, хувилбарын ялгаа болон Brand_Poster_2027_v03 гэсэн жишээ.",
     "topic_tag": "Технологи",
     "processing_token": "7e3b1989-53f7-41cf-a5c8-321e41eaf721",
     "processing_at": "2027-01-02 19:00",
     "attempted_at": "2027-01-02 19:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17999322057110223",
     "metadata_requested": [
       "alt_text",
@@ -9995,7 +9995,9 @@
       "alt_text",
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18088085159738777",
+    "posted_at": "2027-01-02 19:00"
   },
   {
     "id": 955,
