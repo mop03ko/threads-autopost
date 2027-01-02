@@ -10004,13 +10004,13 @@
     "scheduled_at": "2027-01-02 20:30",
     "text": "Багийн ажлыг портфолиод оруулахдаа өөрийн оруулсан хувь нэмрийг тодорхой бичээрэй.\n\nТаны хариуцсан хэсэг, шийдсэн асуудал, сонгосон арга, нотолж болох үр дүнг харуулбал гоё зурагнаас илүү мэргэжлийн туршлага харагдана.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2027-01-02T20:30:18.288218+08:00",
     "topic_tag": "Ажлын тэмдэглэл",
     "processing_token": "0002bdea-a4ea-446a-9cb0-d0f3b78476ff",
     "processing_at": "2027-01-02 20:30",
     "attempted_at": "2027-01-02 20:30",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17999348217110223",
     "metadata_requested": [
       "topic_tag"
@@ -10018,7 +10018,9 @@
     "metadata_sent": [
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18123074801103400",
+    "posted_at": "2027-01-02 20:30"
   },
   {
     "id": 956,
