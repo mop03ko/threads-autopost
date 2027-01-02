@@ -9886,13 +9886,13 @@
     "scheduled_at": "2027-01-02 08:30",
     "text": "Загвараа түр хар, цагаан болгож үзээрэй.\n\nӨнгөгүй болсон ч гол гарчиг, зураг, үйлдлийн товч ялгарч байвал хэмжээ, байрлалын шийдэл ажиллаж байна гэсэн үг. Өнгө бол ялгарал үүсгэдэг олон хэрэгслийн нэг.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2027-01-02T08:30:37.705167+08:00",
     "topic_tag": "Дизайн",
     "processing_token": "0fd4ac25-0784-4716-a32e-9f4b0cdf3dc3",
     "processing_at": "2027-01-02 08:30",
     "attempted_at": "2027-01-02 08:30",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17999239008110223",
     "metadata_requested": [
       "topic_tag"
@@ -9900,7 +9900,9 @@
     "metadata_sent": [
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "18446489704195512",
+    "posted_at": "2027-01-02 08:30"
   },
   {
     "id": 951,
