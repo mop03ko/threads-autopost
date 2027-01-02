@@ -9932,13 +9932,13 @@
     "scheduled_at": "2027-01-02 13:00",
     "text": "Сайтад ангилал зохиохдоо компанийнхаа дотоод нэршлээр эхлэхээс зайлсхий.\n\nБодит бүтээгдэхүүн, мэдээллээ хэрэглэгчээр бүлэглүүлж, юуг хаанаас хайж байгааг ажигла. Ингэж мэдээллийн бүтцээ төлөвлөвөл хайлт хялбар болно.",
     "image_url": null,
-    "status": "processing",
+    "status": "posted",
     "synced_at": "2027-01-02T13:00:16.228469+08:00",
     "topic_tag": "Хэрэглэгчийн туршлага",
     "processing_token": "67b0fb05-2c32-4609-b951-bf3d3cf07954",
     "processing_at": "2027-01-02 13:00",
     "attempted_at": "2027-01-02 13:00",
-    "publication_phase": "publishing",
+    "publication_phase": "published",
     "container_id": "17999271678110223",
     "metadata_requested": [
       "topic_tag"
@@ -9946,7 +9946,9 @@
     "metadata_sent": [
       "topic_tag"
     ],
-    "metadata_fallback_code": null
+    "metadata_fallback_code": null,
+    "threads_id": "17922957915259921",
+    "posted_at": "2027-01-02 13:00"
   },
   {
     "id": 953,
